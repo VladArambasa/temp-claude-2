@@ -1,0 +1,1126 @@
+file,category,name,triangles,kb,size_m,animations,notes
+textures/plaster.png,textures,plaster,,4,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/plasterOld.png,textures,plasterOld,,4,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/wood.png,textures,wood,,5,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/woodH.png,textures,woodH,,6,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/logEnd.png,textures,logEnd,,1,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/roofTiles.png,textures,roofTiles,,3,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/tin.png,textures,tin,,4,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/eternit.png,textures,eternit,,6,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/brick.png,textures,brick,,1,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/concrete.png,textures,concrete,,5,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/panel.png,textures,panel,,4,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/cobble.png,textures,cobble,,4,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/stoneWall.png,textures,stoneWall,,1,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/asphalt.png,textures,asphalt,,5,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/dirt.png,textures,dirt,,5,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/bark.png,textures,bark,,4,32×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/birch.png,textures,birch,,2,32×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/leaves.png,textures,leaves,,7,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/needles.png,textures,needles,,10,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/carpet.png,textures,carpet,,1,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/carpetGreen.png,textures,carpetGreen,,1,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/embroidery.png,textures,embroidery,,2,64×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/lace.png,textures,lace,,0,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/oilcloth.png,textures,oilcloth,,0,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/wallRoller.png,textures,wallRoller,,4,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/floorBoards.png,textures,floorBoards,,5,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/linoleum.png,textures,linoleum,,4,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/kitchenTiles.png,textures,kitchenTiles,,0,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/stoveTiles.png,textures,stoveTiles,,1,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/window.png,textures,window,,1,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/windowEmissive.png,textures,windowEmissive,,0,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/door.png,textures,door,,3,32×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/metalRust.png,textures,metalRust,,7,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/metalPlate.png,textures,metalPlate,,4,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/rock.png,textures,rock,,6,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/water.png,textures,water,,5,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/fresco.png,textures,fresco,,10,128×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/icon.png,textures,icon,,1,32×48 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/grassBlade.png,textures,grassBlade,,2,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/flowers.png,textures,flowers,,3,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/puff.png,textures,puff,,1,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/glow.png,textures,glow,,3,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/lightPool.png,textures,lightPool,,6,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/hay.png,textures,hay,,6,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/fur.png,textures,fur,,2,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/stripes.png,textures,stripes,,0,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/floral.png,textures,floral,,1,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/plaid.png,textures,plaid,,0,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/newspaper.png,textures,newspaper,,0,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/crt.png,textures,crt,,3,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/rust.png,textures,rust,,2,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/soil.png,textures,soil,,5,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/sunflowerFace.png,textures,sunflowerFace,,1,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/bookCover.png,textures,bookCover,,1,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/bagPlastic.png,textures,bagPlastic,,1,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/sacks.png,textures,sacks,,2,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/jarRows.png,textures,jarRows,,1,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/posterOld.png,textures,posterOld,,1,32×48 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/picket.png,textures,picket,,1,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/wireMesh.png,textures,wireMesh,,0,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/wattle.png,textures,wattle,,2,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/wicker.png,textures,wicker,,5,64×64 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/lattice.png,textures,lattice,,0,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/note.png,textures,note,,0,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/skyClouds.png,textures,skyClouds,,0,32×32 px,,Tileable unless noted; tinted by vertex colours in the models
+textures/atlases/signs_atlas.png,textures,signs_atlas,,775,2048×2048 px,,"The painted signs of the valley, page 1 (used by borcanu_valley.glb)"
+textures/atlases/signs_atlas_2.png,textures,signs_atlas_2,,721,2048×2048 px,,"The painted signs of the valley, page 2"
+textures/atlases/signs_atlas_3.png,textures,signs_atlas_3,,693,2048×2048 px,,"The painted signs of the valley, page 3"
+textures/atlases/signs_atlas_4.png,textures,signs_atlas_4,,819,2048×2048 px,,"The painted signs of the valley, page 4"
+textures/atlases/neon_signs_atlas.png,textures,neon_signs_atlas,,67,1024×512 px,,Neon signs (emissive)
+textures/atlases/trees_atlas.png,textures,trees_atlas,,18,256×64 px,,"Bark, birch bark, leaves and a flat tile, used by every tree"
+textures/world/terrain_colour.jpg,textures,terrain_colour,,635,2048×2048 px,,"Colour map of the whole valley terrain, 2048² (north edge at the top)"
+textures/world/terrain_detail.png,textures,terrain_detail,,6,64×64 px,,"Detail texture the game multiplies over the terrain (×2, tiled 300×)"
+models/locations/borcanu_valley.glb,locations,borcanu_valley,412203,39647,840.0 x 235.1 x 840.0,,"The whole valley: terrain, river, roads, village, forest buildings, monastery, factory, cave mouth. Vegetation is separate."
+models/locations/borcanu_valley_vegetation_instanced.glb,locations,borcanu_valley_vegetation_instanced,631104,1809,,,"23019 trees, bushes, grass tufts and crops as GPU instances (needs EXT_mesh_gpu_instancing: Blender 4.x, Unity glTFast, three.js, Babylon). Same data as vegetation_placements.csv."
+models/locations/village_square.glb,locations,village_square,45195,5974,98.0 x 21.5 x 97.0,,"The village square with the inn, shop, town hall, flats, culture house, church and the statue (96 × 96 m, centred on the origin)"
+models/locations/village_main_street_south.glb,locations,village_main_street_south,30924,3819,81.5 x 10.1 x 83.5,,"Houses along the main road near the bus stop (80 × 80 m, centred on the origin)"
+models/locations/monastery_of_the_sacred_borcan.glb,locations,monastery_of_the_sacred_borcan,7310,961,60.7 x 21.8 x 62.3,,"Walled monastery on its hill (60 × 60 m, centred on the origin)"
+models/locations/vegetable_factory.glb,locations,vegetable_factory,30602,3740,120.6 x 47.6 x 121.9,,"The abandoned vegetable-preservation combine on the flat east of the village: its yard, the settling basin, and behind it the quarry cut in steps, with the steel door of the Strategic Reserve (120 × 120 m, centred on the origin)"
+models/locations/ceaunari_camp.glb,locations,ceaunari_camp,18725,2371,48.1 x 9.3 x 44.2,,"Tabăra Ceaunarilor: the pot-makers' camp of old vans and patched tents by the road to the monastery, with the fire, the forge and the stall of pots in five metals (44 × 44 m, centred on the origin)"
+models/locations/onion_cave_and_bandit_camp.glb,locations,onion_cave_and_bandit_camp,6654,821,47.5 x 55.3 x 48.0,,"Cave mouth and the bandit camp (48 × 48 m, centred on the origin)"
+models/locations/borcanu_de_sus.glb,locations,borcanu_de_sus,46823,5431,93.7 x 57.7 x 96.3,,"The village on the cliff: the church with the taller tower, the houses, the clinic and the abandoned townhall (92 × 92 m, centred on the origin)"
+models/locations/makeshift_road_terrace.glb,locations,makeshift_road_terrace,13550,1538,61.0 x 50.9 x 63.1,,"The makeshift road of 1998: the turning terrace of the Rodac Trac and the climb round the cliff (60 × 60 m, centred on the origin)"
+models/locations/autogara_rodac_trac.glb,locations,autogara_rodac_trac,2971,462,34.0 x 5.3 x 37.2,,"The bus station of the Rodac Trac: the loop, the shelter, the dispatcher's booth and the methane tank (36 × 36 m, centred on the origin)"
+models/locations/police_post_and_bank.glb,locations,police_post_and_bank,12378,1709,31.6 x 16.3 x 31.4,,"East of the square: the police post with its patrol car, and Bank-Cor (32 × 32 m, centred on the origin)"
+models/locations/village_school.glb,locations,village_school,1934,337,27.0 x 8.6 x 27.7,,"The school, its yard, the flag and the hopscotch (28 × 28 m, centred on the origin)"
+models/locations/mansion_of_domnul_sandu.glb,locations,mansion_of_domnul_sandu,5760,749,47.4 x 13.4 x 48.2,,"The palace, its fence and the sign of hope (48 × 48 m, centred on the origin)"
+models/locations/hermit_camp.glb,locations,hermit_camp,1790,285,31.7 x 13.1 x 31.7,,"Moș Ilarion's camp in the forest (30 × 30 m, centred on the origin)"
+models/locations/ranger_hut_ocol_silvic.glb,locations,ranger_hut_ocol_silvic,1952,314,28.4 x 12.6 x 28.4,,"The forest ranger's hut (28 × 28 m, centred on the origin)"
+models/locations/waterfall_and_grotto.glb,locations,waterfall_and_grotto,1412,210,40.0 x 54.3 x 37.9,,"Waterfall with the hidden grotto (40 × 40 m, centred on the origin)"
+models/locations/forest_shrine.glb,locations,forest_shrine,1192,182,23.1 x 13.3 x 20.8,,"Shrine of the Perfect Eggplant (20 × 20 m, centred on the origin)"
+models/locations/lost_bus.glb,locations,lost_bus,1050,185,20.4 x 4.4 x 19.0,,"The bus that took a wrong turn in 1994 (20 × 20 m, centred on the origin)"
+models/locations/radio_mast_hill.glb,locations,radio_mast_hill,1176,196,28.0 x 45.4 x 27.6,,"The radio mast on its hill (28 × 28 m, centred on the origin)"
+models/locations/tower_of_the_bean.glb,locations,tower_of_the_bean,4574,628,26.9 x 12.2 x 26.2,,"Turnul Fasolei, the tower of the Bean Zacuscari, west of the western strip fields: the tower, its yard with the bean poles and the bat rack, and the end of Drumul Fasolei (28 × 28 m, centred on the origin)"
+models/locations/tower_of_the_mushroom.glb,locations,tower_of_the_mushroom,4452,622,26.3 x 11.2 x 29.7,,"Turnul Ciupercii, the tower of the Mushroom Zacuscari, east of the eastern fields: the porcini tower, its yard with the drying racks and the mushroom logs, and the end of Drumul Ciupercii (28 × 28 m, centred on the origin)"
+models/locations/building_site_strada_principala_7.glb,locations,building_site_strada_principala_7,2790,404,21.1 x 5.3 x 21.7,,"Cip-Cip's building site at Strada Principală 7: the red-brick house of 1998 and its new extension, the mixer, the sand, the gravel, the bricks and the board (22 × 22 m, centred on the origin)"
+models/locations/welding_atelier_marsia.glb,locations,welding_atelier_marsia,3714,529,17.4 x 7.4 x 18.0,,"Mărsia's welding workshop behind the abandoned townhall of Borcanu de Sus (18 × 18 m, centred on the origin)"
+models/locations/sapca_and_aleea_prosperitatii.glb,locations,sapca_and_aleea_prosperitatii,3019,483,32.1 x 6.5 x 32.2,,"The Șapca, Doamna Rodica's franchise shop on Aleea Prosperității, with the giant cap on the roof, the hot dog stand and the back door for the night deliveries (32 × 32 m, centred on the origin)"
+models/locations/benzinaria_lui_petrisor.glb,locations,benzinaria_lui_petrisor,2258,432,26.3 x 13.9 x 30.3,,"Benzinăria lui Petrișor on the west side of the main road: the forecourt, the canopy with its two pumps of 1983, the kiosk, the bench, the price board and the Roșiitas posters (30 × 30 m, centred on the origin)"
+models/locations/tunnel_mouth_and_rubble.glb,locations,tunnel_mouth_and_rubble,3119,408,28.0 x 30.2 x 27.5,,"Tunelul Borcanu (1974), collapsed again: the cutting, the portal with half a banner, the heap of rubble and the hand-painted sign in front of it — over the rubble, only the Salvarea's stretcher (28 × 28 m, centred on the origin)"
+models/interiors/factory_hall.glb,interiors,factory_hall,9484,1217,40.4 x 9.5 x 28.4,,Hala Principală — Secția Zacuscă
+models/interiors/factory_vault.glb,interiors,factory_vault,7700,978,20.4 x 7.3 x 50.4,,Depozitul Strategic Nr. 1
+models/interiors/grotto.glb,interiors,grotto,314,62,6.4 x 3.4 x 8.4,,Grota din Spatele Cascadei
+models/interiors/cave.glb,interiors,cave,7336,909,39.1 x 5.7 x 48.4,,Peștera Cepei
+models/interiors/townhall_sus.glb,interiors,townhall_sus,2002,318,13.4 x 3.2 x 13.4,,Primăria Borcanu de Sus
+models/interiors/clinic_sus.glb,interiors,clinic_sus,3816,552,7.6 x 3.1 x 9.4,,Dispensarul Uman Borcanu de Sus
+models/interiors/house_florica.glb,interiors,house_florica,2876,436,6.8 x 3.0 x 9.2,,Casa Floricăi
+models/interiors/police.glb,interiors,police,926,186,7.4 x 3.0 x 6.4,,Postul de Poliție
+models/interiors/school.glb,interiors,school,2144,360,9.4 x 3.4 x 8.4,,Școala Gimnazială «Ion Borcănescu»
+models/interiors/bank.glb,interiors,bank,1010,213,8.4 x 3.4 x 7.4,,Bank-Cor
+models/interiors/tower_fasole.glb,interiors,tower_fasole,3926,535,5.6 x 3.4 x 5.9,,Turnul Fasolei
+models/interiors/tower_ciuperci.glb,interiors,tower_ciuperci,4128,567,5.4 x 3.3 x 5.5,,Turnul Ciupercii
+models/interiors/plm.glb,interiors,plm,2860,429,8.4 x 3.2 x 6.4,,Sediul Partidului Liberal Muncitoresc
+models/interiors/pnm.glb,interiors,pnm,2366,359,7.4 x 3.1 x 6.4,,Sediul Partidului Național Muncitoresc
+models/interiors/sapca.glb,interiors,sapca,40078,4792,11.6 x 3.6 x 8.8,,Șapca — Magazin de Franciză
+models/interiors/conac_iuga.glb,interiors,conac_iuga,1850,358,12.4 x 3.6 x 9.4,,Conacul Iuga
+models/interiors/benzinarie.glb,interiors,benzinarie,1226,203,6.0 x 3.0 x 4.4,,Benzinăria lui Petrișor
+models/interiors/house_maria.glb,interiors,house_maria,3200,488,6.8 x 3.0 x 9.2,,Casa Mariei
+models/interiors/house_floarea.glb,interiors,house_floarea,4064,574,6.8 x 3.0 x 9.2,,Casa Doamnei Floarea
+models/interiors/house_vasile.glb,interiors,house_vasile,3270,462,6.8 x 3.0 x 9.2,,Casa lui Vasile
+models/interiors/house_mitica.glb,interiors,house_mitica,2602,416,6.8 x 3.0 x 9.2,,Casa lui Nea Mitică
+models/interiors/house_abandoned.glb,interiors,house_abandoned,7768,994,6.4 x 6.2 x 6.7,,Casa Părăsită
+models/interiors/tavern.glb,interiors,tavern,6494,859,16.4 x 3.2 x 9.4,,Hanul Borcanul de Aur
+models/interiors/tavern_cellar.glb,interiors,tavern_cellar,5218,658,8.4 x 2.6 x 6.4,,Pivnița Hanului
+models/interiors/shop.glb,interiors,shop,9674,1208,9.4 x 3.2 x 6.9,,Magazin Mixt
+models/interiors/primarie.glb,interiors,primarie,2048,343,15.4 x 3.2 x 14.4,,Primăria Comunei Borcanu
+models/interiors/church.glb,interiors,church,3020,425,8.8 x 6.2 x 16.4,,Biserica Borcanu de Jos
+models/interiors/garage_costel.glb,interiors,garage_costel,1248,213,9.0 x 3.6 x 8.0,,Vulcanizare Costel
+models/interiors/tower_ceapa.glb,interiors,tower_ceapa,2468,351,6.9 x 3.4 x 6.9,,Turnul Doctorului Ceapă
+models/interiors/monastery_archive.glb,interiors,monastery_archive,42636,5042,7.4 x 4.2 x 12.4,,Arhiva Rețetelor
+models/interiors/monastery_chilii.glb,interiors,monastery_chilii,13714,1737,15.6 x 3.2 x 5.0,,Chiliile Mănăstirii
+models/interiors/monastery_refectory.glb,interiors,monastery_refectory,5946,754,12.4 x 3.6 x 9.4,,Trapeza Mănăstirii
+models/interiors/house_gica.glb,interiors,house_gica,2662,432,6.8 x 3.0 x 9.2,,Casa lui Nea Gică
+models/interiors/house_ileana.glb,interiors,house_ileana,2722,424,6.8 x 3.0 x 9.2,,Casa Babei Ileana
+models/interiors/house_veta.glb,interiors,house_veta,3074,455,6.8 x 3.0 x 9.2,,Casa Babei Veta
+models/interiors/house_pantelimon.glb,interiors,house_pantelimon,3360,425,6.8 x 3.0 x 9.2,,Casa lui Moș Pantelimon
+models/interiors/house_ionel.glb,interiors,house_ionel,2720,427,6.8 x 3.0 x 9.2,,Casa lui Ionel
+models/interiors/house_tache.glb,interiors,house_tache,2522,401,6.8 x 3.0 x 9.2,,Casa lui Nea Tache
+models/interiors/house_geta.glb,interiors,house_geta,3266,492,6.8 x 3.0 x 9.2,,Casa Tantei Geta
+models/interiors/house_dobre.glb,interiors,house_dobre,2578,414,6.8 x 3.0 x 9.2,,Casa Familiei Dobre
+models/interiors/house_sevastita.glb,interiors,house_sevastita,2774,415,6.8 x 3.0 x 9.2,,Casa Tantei Sevastița
+models/interiors/house_popescu.glb,interiors,house_popescu,2500,404,6.8 x 3.0 x 9.2,,Casa Familiei Popescu
+models/interiors/house_primar.glb,interiors,house_primar,2850,452,6.8 x 3.0 x 9.2,,Casa Primarului
+models/interiors/house_fanel.glb,interiors,house_fanel,2578,415,6.8 x 3.0 x 9.2,,Casa lui Nea Fănel
+models/interiors/house_stan.glb,interiors,house_stan,2602,416,6.8 x 3.0 x 9.2,,Casa Familiei Stan
+models/interiors/house_pavel.glb,interiors,house_pavel,2640,423,6.8 x 3.0 x 9.2,,Casa lui Moș Pavel
+models/interiors/house_ursu.glb,interiors,house_ursu,2518,403,6.8 x 3.0 x 9.2,,Casa Familiei Ursu
+models/interiors/house_relu.glb,interiors,house_relu,2658,425,6.8 x 3.0 x 9.2,,Casa lui Relu și Feri
+models/interiors/house_viorica.glb,interiors,house_viorica,2586,405,6.8 x 3.0 x 9.2,,Casa Asistentei Viorica
+models/interiors/spital.glb,interiors,spital,3876,531,6.8 x 3.6 x 16.8,,"Spitalul Municipal, Cucuieții din Deal"
+models/interiors/onion_temple.glb,interiors,onion_temple,5112,644,10.6 x 3.5 x 10.6,,Templul Cepei
+models/interiors/camin.glb,interiors,camin,5800,821,15.6 x 4.4 x 10.8,,Căminul Cultural
+models/interiors/camin_cellar.glb,interiors,camin_cellar,38600,4568,12.4 x 2.7 x 8.4,,Pivnița Căminului
+models/interiors/bloc.glb,interiors,bloc,5518,821,3.6 x 11.5 x 6.5,,"Bloc A1, Scara A"
+models/interiors/bloc_subsol.glb,interiors,bloc_subsol,24906,2994,7.0 x 2.4 x 10.4,,Subsolul Blocului A1
+models/interiors/bloc_ap1.glb,interiors,bloc_ap1,5772,807,6.8 x 2.8 x 9.0,,Bloc A1 · Ap. 1 — Croitoru
+models/interiors/bloc_ap2.glb,interiors,bloc_ap2,5046,712,6.8 x 2.8 x 9.0,,Bloc A1 · Ap. 2 — Pârvu
+models/interiors/bloc_ap3.glb,interiors,bloc_ap3,7962,1087,6.8 x 2.8 x 10.3,,Bloc A1 · Ap. 3 — Pop
+models/interiors/bloc_ap4.glb,interiors,bloc_ap4,6116,856,6.8 x 2.8 x 10.3,,Bloc A1 · Ap. 4 — Mănescu
+models/interiors/bloc_ap5.glb,interiors,bloc_ap5,4606,645,6.8 x 2.8 x 9.0,,Bloc A1 · Ap. 5 — Stoica
+models/interiors/bloc_ap6.glb,interiors,bloc_ap6,6718,945,6.8 x 2.8 x 10.3,,Bloc A1 · Ap. 6 — Porumbaru
+models/interiors/bloc_ap7.glb,interiors,bloc_ap7,4678,707,6.8 x 2.8 x 10.3,,Bloc A1 · Ap. 7 — Vânătoru
+models/interiors/bloc_ap8.glb,interiors,bloc_ap8,5582,776,6.8 x 2.8 x 10.3,,Bloc A1 · Ap. 8 — Radu
+models/characters/vasile.glb,characters,vasile,322,566,0.73 x 1.85 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Vasile — Leans Against Fences
+models/characters/maria.glb,characters,maria,350,571,0.73 x 1.81 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Baba Maria — Knows Everything Within 30 km
+models/characters/floarea.glb,characters,floarea,518,601,0.83 x 1.91 x 0.76,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Doamna Floarea — Supervisor of the Garden
+models/characters/gica.glb,characters,gica,302,709,0.83 x 1.95 x 0.48,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Protest March Cower,"Nea Gică — Has Theories. Extra clips: Protest, March, Cower. Held things are separate bones (Prop_placard), shown and hidden by scale in each clip"
+models/characters/ionel.glb,characters,ionel,286,559,0.73 x 1.87 x 0.47,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Ionel — Master of the Warhorse Fulger
+models/characters/primar.glb,characters,primar,286,558,0.83 x 1.84 x 0.48,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Primarul Pătlăgeanu — Mayor of the Commune of Borcanu
+models/characters/mirela.glb,characters,mirela,382,574,0.73 x 1.92 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Doamna Mirela — Secretary (On Break)
+models/characters/leni.glb,characters,leni,414,580,0.83 x 1.91 x 0.76,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Tanti Leni — Magazin Mixt
+models/characters/bebe.glb,characters,bebe,286,558,0.83 x 1.84 x 0.52,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Nea Bebe — Innkeeper
+models/characters/mache.glb,characters,mache,362,682,0.73 x 1.96 x 0.40,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Drive Sway,"Mache — Șofer, Taxi Caxi. Extra clips: Drive, Sway"
+models/characters/gelu.glb,characters,gelu,342,753,0.83 x 1.85 x 0.48,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Drive Sway,"Gelu Ambreiaj — Șofer, Taxi Caxi. Extra clips: Drive, Sway. Held things are separate bones (Prop_bottle), shown and hidden by scale in each clip"
+models/characters/costel.glb,characters,costel,334,567,0.73 x 1.87 x 0.47,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Costel — Repairs Anything (With Wire)
+models/characters/ceapa.glb,characters,ceapa,406,580,0.67 x 1.95 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Dr. Ceapă — Scholar of Onions
+models/characters/mitica.glb,characters,mitica,274,557,0.73 x 1.85 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Nea Mitică — Owner of the Fence (Disputed)
+models/characters/tache.glb,characters,tache,286,559,0.67 x 1.87 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Nea Tache — Owner of the Fence (Also Disputed)
+models/characters/veta.glb,characters,veta,330,568,0.73 x 1.81 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Baba Veta — Grandmother
+models/characters/ileana.glb,characters,ileana,354,572,0.73 x 1.81 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Baba Ileana — Sells Potatoes
+models/characters/geta.glb,characters,geta,382,574,0.73 x 1.92 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Tanti Geta — Rival of Doamna Floarea
+models/characters/sandu.glb,characters,sandu,250,552,0.83 x 1.84 x 0.48,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Domnul Sandu — Returned from Italy
+models/characters/pantelimon.glb,characters,pantelimon,286,562,0.73 x 2.16 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Moș Pantelimon — Walks to the Shop
+models/characters/lenuta.glb,characters,lenuta,374,576,0.73 x 1.81 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Tanti Lenuța — Carries Bags
+models/characters/paznic.glb,characters,paznic,334,568,0.73 x 1.85 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Paznicul Dumitru — Night Watchman since 1991
+models/characters/silviu.glb,characters,silviu,334,568,0.73 x 1.85 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Pădurarul Silviu — Ranger of Ocolul Silvic
+models/characters/ilarion.glb,characters,ilarion,310,564,0.73 x 1.98 x 0.66,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Moș Ilarion — Hermit of the Great Forest
+models/characters/borcan.glb,characters,borcan,330,567,0.73 x 2.00 x 0.66,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Părintele Borcan — Abbot of the Order of the Sacred Borcan
+models/characters/paftenie.glb,characters,paftenie,318,564,0.73 x 2.00 x 0.66,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Fratele Paftenie — Gardener of the Monastery
+models/characters/chiril.glb,characters,chiril,338,567,0.83 x 2.00 x 0.81,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Fratele Chiril — Keeper of the Gate
+models/characters/haralambie.glb,characters,haralambie,506,799,0.76 x 2.08 x 0.69,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Bless Cense,"Părintele Haralambie Hornescu — Parohul Bisericii · Patronul Taxi Caxi. Extra clips: Bless, Cense. Held things are separate bones (Prop_censer), shown and hidden by scale in each clip"
+models/characters/nuya.glb,characters,nuya,530,757,0.73 x 2.05 x 0.54,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Sing SingGesture RideTricycle,"Nuya — Csángó Troubadour · Răcituri. Extra clips: Sing, SingGesture (128 BPM, one loop = 4 beats), RideTricycle (sit him at the origin of vehicles/tricycle_nuya.glb, 5 cm back)"
+models/characters/ilie.glb,characters,ilie,318,584,0.83 x 1.85 x 0.49,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Drive,Nea Ilie — Driver of the Rodac Trac (since 1987). Extra clip: Drive
+models/characters/bula.glb,characters,bula,378,575,0.83 x 1.90 x 0.49,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Agent-șef Bulă — Postul de Poliție Borcanu de Jos
+models/characters/profesoara.glb,characters,profesoara,282,608,0.73 x 1.79 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Teach,Doamna Lăcrămioara — Profesoară (de toate). Extra clip: Teach
+models/characters/ionut.glb,characters,ionut,350,596,0.50 x 1.32 x 0.27,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Desk,"Ionuț — Clasa a III-a, banca a doua. Extra clip: Desk"
+models/characters/maricica.glb,characters,maricica,294,585,0.48 x 1.18 x 0.41,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Desk,Maricica — Premiantă. Extra clip: Desk
+models/characters/gigel.glb,characters,gigel,266,583,0.51 x 1.28 x 0.27,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Desk,Gigel — Reflectează. Extra clip: Desk
+models/characters/dorel.glb,characters,dorel,430,641,0.83 x 1.88 x 0.55,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Choir ChoirSing,"Dorel — Bas · Ghișeul 1. One of the three singing clerks of Bank-Cor. Extra clips: Choir, ChoirSing"
+models/characters/remus.glb,characters,remus,434,642,0.73 x 1.88 x 0.50,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Choir ChoirSing,"Remus — Bariton · Ghișeul 2. One of the three singing clerks of Bank-Cor. Extra clips: Choir, ChoirSing"
+models/characters/mihai.glb,characters,mihai,422,641,0.67 x 1.88 x 0.50,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Choir ChoirSing,"Mihai — Tenor · Ghișeul 3. One of the three singing clerks of Bank-Cor. Extra clips: Choir, ChoirSing"
+models/characters/viorica.glb,characters,viorica,426,582,0.83 x 1.92 x 0.76,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Asistenta Viorica — Dispensarul Uman Borcanu de Sus
+models/characters/florica.glb,characters,florica,374,575,0.73 x 1.81 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Florica — Fiica Tantei Lenuța
+models/characters/pavel.glb,characters,pavel,298,565,0.73 x 2.16 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Moș Pavel — The Oldest Man in Borcanu de Sus
+models/characters/relu.glb,characters,relu,262,590,0.83 x 1.78 x 0.48,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Run Attack,"Relu Pietricelu — Relații cu Clienții, Bank-Cor. Collects for Bank-Cor. Extra clips: Run, Attack"
+models/characters/feri.glb,characters,feri,266,596,0.72 x 1.98 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Run Attack,"Feri Sămădăul — Recuperări, Bank-Cor. Collects for Bank-Cor. Extra clips: Run, Attack"
+models/characters/aurel.glb,characters,aurel,506,602,0.76 x 2.43 x 0.62,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Meșterul Aurel — Vătaful Clanului Ceaunarilor
+models/characters/nelu.glb,characters,nelu,482,593,0.73 x 2.34 x 0.60,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Nelu Ciocan — Fierarul Clanului
+models/characters/fanel.glb,characters,fanel,490,596,0.73 x 2.34 x 0.60,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Fănel — Păzitorul Ceaunului
+models/characters/iancu.glb,characters,iancu,506,598,0.67 x 2.49 x 0.60,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Moș Iancu — Cel Mai Bătrân Ceaunar
+models/characters/iancut_turbo.glb,characters,iancut_turbo,714,659,0.68 x 1.87 x 0.40,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Drive,Iancuț «Turbo» — Nepotul lui Moș Iancu. Extra clip: Drive
+models/characters/claudiu_v_todor.glb,characters,claudiu_v_todor,362,573,0.73 x 1.84 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Claudiu V. Todor — Președintele PNM · Căpitan (r.)
+models/characters/cipcip.glb,characters,cipcip,418,1041,0.62 x 1.81 x 0.40,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead LayBricks Shovel SitEat Cower SitGround,"Cip-Cip — Constructor (din 1998). Extra clips: LayBricks, Shovel, SitEat, Cower, SitGround. Held things are separate bones (Prop_trowel, Prop_shovel, Prop_bread, Prop_bottle), shown and hidden by scale in each clip"
+models/characters/marsia.glb,characters,marsia,482,931,0.91 x 2.18 x 0.53,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Weld BeatWithSlipper,"Mărsia — Atelier de Sudură, Borcanu de Sus. Extra clips: Weld, BeatWithSlipper. Held things are separate bones (Prop_torch, Prop_slipper, Prop_bottle), shown and hidden by scale in each clip. The welding mask is its own bone (Mask)"
+models/characters/fasolica.glb,characters,fasolica,406,626,0.73 x 1.85 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead BatFight BatRest,"Fasolică — Zacuscar de Fasole. Extra clips: BatFight, BatRest"
+models/characters/iahnie.glb,characters,iahnie,450,632,0.83 x 1.85 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead BatFight BatRest,"Costică Iahnie — Zacuscar de Fasole. Extra clips: BatFight, BatRest"
+models/characters/pastaie.glb,characters,pastaie,550,650,0.67 x 1.97 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead BatFight BatRest,"Mitruț Păstaie — Zacuscar de Fasole. Extra clips: BatFight, BatRest"
+models/characters/galbior.glb,characters,galbior,406,625,0.73 x 1.92 x 0.68,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead BatFight BatRest,"Gălbior — Zacuscar de Ciuperci. Extra clips: BatFight, BatRest"
+models/characters/ghebe.glb,characters,ghebe,438,629,0.83 x 1.92 x 0.68,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead BatFight BatRest,"Ghebe — Zacuscar de Ciuperci. Extra clips: BatFight, BatRest"
+models/characters/zbarciog.glb,characters,zbarciog,418,627,0.67 x 1.92 x 0.68,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead BatFight BatRest,"Zbârciog — Zacuscar de Ciuperci. Extra clips: BatFight, BatRest"
+models/characters/fasolar.glb,characters,fasolar,436,754,1.74 x 2.63 x 0.53,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Banner,"Teofil Fasolescu — Marele Fasolar · Turnul Fasolei. Extra clip: Banner. Held things are separate bones (Prop_banner), shown and hidden by scale in each clip"
+models/characters/hribu.glb,characters,hribu,392,746,1.60 x 2.58 x 0.51,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Banner,"Nea Hribu — Marele Ciupercar · Turnul Ciupercii. Extra clip: Banner. Held things are separate bones (Prop_banner), shown and hidden by scale in each clip"
+models/characters/vanatoru.glb,characters,vanatoru,370,730,0.72 x 1.84 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Megaphone,"Domnul Vânătoru — Președintele Ligii Anti-Roșie. Extra clip: Megaphone. Held things are separate bones (Prop_newspaper, Prop_megaphone), shown and hidden by scale in each clip"
+models/characters/sofica.glb,characters,sofica,462,727,1.00 x 1.94 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Protest March Cower,"Doamna Sofica — Liga Anti-Roșie. Extra clips: Protest, March, Cower. Held things are separate bones (Prop_placard), shown and hidden by scale in each clip"
+models/characters/marin.glb,characters,marin,318,705,1.10 x 1.98 x 0.48,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Protest March Cower,"Nea Marin — Liga Anti-Roșie. Extra clips: Protest, March, Cower. Held things are separate bones (Prop_placard), shown and hidden by scale in each clip"
+models/characters/lili.glb,characters,lili,254,693,1.00 x 1.94 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Protest March Cower,"Lili — Liga Anti-Roșie. Extra clips: Protest, March, Cower. Held things are separate bones (Prop_placard), shown and hidden by scale in each clip"
+models/characters/gheri.glb,characters,gheri,354,657,0.83 x 1.85 x 0.51,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Carve,"Gheri — Ghereta lui Gheri · Șaorma. Extra clip: Carve. Held things are separate bones (Prop_longKnife), shown and hidden by scale in each clip"
+models/characters/iuga.glb,characters,iuga,638,753,0.58 x 1.72 x 0.47,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,"Doamna Mădălina Iuga — Born 1921 · Conacul Iuga. Held things are separate bones (Prop_cane, Prop_jar), shown and hidden by scale in each clip"
+models/characters/rodica.glb,characters,rodica,594,738,0.83 x 1.91 x 0.76,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,"Doamna Rodica Pătlăgeanu — Gestionar, Șapca · Soția Primarului. Held things are separate bones (Prop_clipboard, Prop_jar), shown and hidden by scale in each clip"
+models/characters/tinel.glb,characters,tinel,286,565,0.64 x 1.80 x 0.45,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Tinel — Hot Dog Șapca · Nepotul Primarului
+models/characters/petrisor.glb,characters,petrisor,422,646,0.83 x 1.85 x 0.48,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,"Petrișor — Benzinăria lui Petrișor · Agent Roșiitas. Held things are separate bones (Prop_fuelNozzle), shown and hidden by scale in each clip"
+models/characters/gogonea.glb,characters,gogonea,362,640,0.88 x 2.07 x 0.50,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,"Gogonea — Muncitor, Platoul Iugăi. Held things are separate bones (Prop_hoe), shown and hidden by scale in each clip"
+models/characters/patlagel.glb,characters,patlagel,454,592,0.62 x 1.79 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,"Pătlăgel — Muncitor, Platoul Iugăi"
+models/characters/gogu.glb,characters,gogu,342,574,0.90 x 2.17 x 0.52,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Gogu — Șeful Bandei · Nepotul lui Moș Pantelimon
+models/characters/rozalia.glb,characters,rozalia,382,575,0.73 x 1.91 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Doamna Rozalia — Administrator · Asociația de Proprietari Bloc A1
+models/characters/parvu.glb,characters,parvu,310,564,0.67 x 1.85 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Colonelul Pârvu — Col. (r.) · Ap. 2 · Registrul de Intrări-Ieșiri
+models/characters/ghita.glb,characters,ghita,258,554,0.83 x 1.87 x 0.49,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Nea Ghiță — Ap. 3 · Strungar la Combinat (pensionar)
+models/characters/saveta.glb,characters,saveta,414,580,0.83 x 1.92 x 0.76,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Tanti Saveta — Ap. 3 · Bucătăreasă la cantina Combinatului (pensionară)
+models/characters/bujor.glb,characters,bujor,266,557,0.72 x 1.84 x 0.41,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Inginerul Bujor — Ap. 4 · Inginer-Șef al Combinatului (1979–1991)
+models/characters/marius.glb,characters,marius,242,551,0.73 x 1.84 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Marius — Ap. 5 · Întors din Valencia
+models/characters/andreea.glb,characters,andreea,250,552,0.73 x 1.79 x 0.48,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Andreea — Ap. 5 · Întoarsă din Valencia
+models/characters/darius.glb,characters,darius,350,573,0.45 x 1.20 x 0.24,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Darius — Ap. 5 · Șase Ani și Jumătate
+models/characters/zenovie.glb,characters,zenovie,346,570,0.73 x 1.85 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Nea Zenovie — Ap. 6 · Columbofil · Poștașul Comunei (1971–2004)
+models/characters/iosif.glb,characters,iosif,350,570,0.67 x 1.94 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Domnul Iosif — Ap. 8 · Radioamator YO2-IR · Radioficarea (1974–1999)
+models/characters/police_vasilache.glb,characters,police_vasilache,378,595,0.83 x 1.90 x 0.49,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Drive,Plutonierul Vasilache — Poliția · The Patrol on Duty. Extra clip: Drive
+models/characters/police_ciupitu.glb,characters,police_ciupitu,346,571,0.67 x 1.90 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Agentul Ciupitu — Poliția · The Patrol on Duty
+models/characters/paramedic_florin.glb,characters,paramedic_florin,338,594,0.73 x 1.84 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Kneel,Asistentul Florin — Salvarea · The Crew on Call. Extra clip: Kneel
+models/characters/ambulance_driver_costica.glb,characters,ambulance_driver_costica,370,593,0.83 x 1.78 x 0.49,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Drive,Nea Costică — Driver of the Salvare. Extra clip: Drive
+models/characters/fireman_stinga.glb,characters,fireman_stinga,398,629,0.73 x 1.88 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Drive Hose,"Plutonierul Stingă — Pompierii · The County Detachment. Extra clips: Drive, Hose"
+models/characters/fireman_udrea.glb,characters,fireman_udrea,322,592,0.73 x 1.88 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Work,Caporalul Udrea — Pompierii · The County Detachment. Extra clip: Work
+models/characters/gendarme_scutaru.glb,characters,gendarme_scutaru,410,646,1.12 x 1.88 x 0.48,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Drive Baton,"Jandarmul Scutaru — Jandarmeria · Intervention Squad. Extra clips: Drive, Baton"
+models/characters/gendarme_bastonescu.glb,characters,gendarme_bastonescu,378,622,1.02 x 1.88 x 0.42,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Baton,Jandarmul Bastonescu — Jandarmeria · Intervention Squad. Extra clip: Baton
+models/characters/gendarme_pumnea.glb,characters,gendarme_pumnea,390,624,1.02 x 1.88 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Baton,Jandarmul Pumnea — Jandarmeria · Intervention Squad. Extra clip: Baton
+models/characters/gendarme_ciomag.glb,characters,gendarme_ciomag,378,622,0.96 x 1.88 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Baton,Jandarmul Ciomag — Jandarmeria · Intervention Squad. Extra clip: Baton
+models/characters/ghipsaru.glb,characters,ghipsaru,278,558,0.73 x 1.84 x 0.39,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,"Doctorul Ghipsaru — Spitalul Municipal, Cucuieții din Deal · Orthopaedics and Everything Else"
+models/characters/tamara.glb,characters,tamara,318,587,0.73 x 1.85 x 0.63,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Desk,"Asistenta Tamara — Spitalul Municipal, Cucuieții din Deal · Ward 4. Extra clip: Desk"
+models/characters/fanica.glb,characters,fanica,242,551,0.73 x 1.78 x 0.36,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead,Nea Fănică — Bed 3 · For Three Weeks
+models/characters/bandit_tracksuit.glb,characters,bandit_tracksuit,234,603,0.73 x 1.95 x 0.38,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Run CombatIdle Attack,Jar bandit of the Onion Cave
+models/characters/bandit_jacket.glb,characters,bandit_jacket,230,602,0.73 x 1.78 x 0.36,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Run CombatIdle Attack,Jar bandit of the Onion Cave
+models/characters/bandit_moustache.glb,characters,bandit_moustache,430,636,0.73 x 1.96 x 0.47,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Run CombatIdle Attack,Jar bandit of the Onion Cave
+models/characters/bandit_chief_gogu.glb,characters,bandit_chief_gogu,366,632,0.91 x 2.21 x 0.53,Idle Walk Talk Sit SitTalk SitDrink LeanOnFence Work Hoe Drink Sleep Pray AtLiturgy Phone ArmsCrossed HandsOnHips Stir Cheer Dead Run CombatIdle Attack,"Șeful Bandei, Gogu — boss of the Onion Cave"
+models/characters/drunkard_fane_pahar.glb,characters,drunkard_fane_pahar,418,267,0.83 x 1.96 x 0.49,Idle Walk Stagger Talk Attack,"Fane Pahar — one of the three drunkards of the night, thrown out of the inn at closing time, with his bottle. Clips: Idle, Walk, Stagger (the chase), Talk, Attack (the bottle)"
+models/characters/drunkard_vasile_damigeana.glb,characters,drunkard_vasile_damigeana,322,251,0.73 x 1.85 x 0.42,Idle Walk Stagger Talk Attack,"Vasile Damigeană — one of the three drunkards of the night, thrown out of the inn at closing time, with his bottle. Clips: Idle, Walk, Stagger (the chase), Talk, Attack (the bottle)"
+models/characters/drunkard_ionica_halba.glb,characters,drunkard_ionica_halba,266,242,0.67 x 1.84 x 0.39,Idle Walk Stagger Talk Attack,"Ionică Halbă — one of the three drunkards of the night, thrown out of the inn at closing time, with his bottle. Clips: Idle, Walk, Stagger (the chase), Talk, Attack (the bottle)"
+models/characters/plm_voter_popescu_ion.glb,characters,plm_voter_popescu_ion,350,220,0.73 x 1.84 x 0.39,Idle Walk Bite Rise,"Popescu Ion (1931–1998) — a voter of the Partidul Liberal Muncitoresc, risen from the cemetery at night. Clips: Idle, Walk, Bite, Rise (up out of the ground: the Root bone starts 1.8 m down)"
+models/characters/plm_voter_ionescu_maria.glb,characters,plm_voter_ionescu_maria,434,234,0.73 x 1.81 x 0.63,Idle Walk Bite Rise,"Ionescu Maria (1925–2003) — a voter of the Partidul Liberal Muncitoresc, risen from the cemetery at night. Clips: Idle, Walk, Bite, Rise (up out of the ground: the Root bone starts 1.8 m down)"
+models/characters/plm_voter_vasilescu_gheorghe.glb,characters,plm_voter_vasilescu_gheorghe,358,221,0.83 x 1.78 x 0.55,Idle Walk Bite Rise,"Vasilescu Gheorghe (1940–2011) — a voter of the Partidul Liberal Muncitoresc, risen from the cemetery at night. Clips: Idle, Walk, Bite, Rise (up out of the ground: the Root bone starts 1.8 m down)"
+models/characters/plm_voter_dumitrescu_aurel.glb,characters,plm_voter_dumitrescu_aurel,502,248,0.67 x 2.01 x 0.40,Idle Walk Bite Rise,"Dumitrescu Aurel (1919–1987) — a voter of the Partidul Liberal Muncitoresc, risen from the cemetery at night. Clips: Idle, Walk, Bite, Rise (up out of the ground: the Root bone starts 1.8 m down)"
+models/characters/ambulantier_pink_trandafir.glb,characters,ambulantier_pink_trandafir,338,225,0.73 x 1.84 x 0.39,Idle Walk Catch Talk Drive Sit,"Ambulanțierul Trandafir — one of the two ambulanțieri in pink of the black ambulance, who come at night when nobody has called. Clips: Idle, Walk, Catch (running, arms out), Talk, Drive, Sit"
+models/characters/ambulantiera_pink_bujor.glb,characters,ambulantiera_pink_bujor,370,231,0.73 x 1.79 x 0.48,Idle Walk Catch Talk Drive Sit,"Ambulanțiera Bujor — one of the two ambulanțieri in pink of the black ambulance, who come at night when nobody has called. Clips: Idle, Walk, Catch (running, arms out), Talk, Drive, Sit"
+models/creatures/wolf.glb,creatures,wolf,292,113,0.46 x 1.12 x 1.91,Idle Walk Run Bite,Grey wolf of the Great Forest
+models/creatures/goose.glb,creatures,goose,392,128,0.44 x 0.95 x 0.72,Idle Walk Run Angry,The goose of the southern meadow. Feared.
+models/creatures/mutant_pepper.glb,creatures,mutant_pepper,600,129,0.84 x 1.71 x 0.87,Idle Hop,Mutant pepper of the old factory
+models/creatures/mutant_eggplant.glb,creatures,mutant_eggplant,668,141,0.76 x 1.68 x 0.79,Idle Hop,Mutant eggplant of the old factory
+models/creatures/mutant_tomato.glb,creatures,mutant_tomato,3660,650,0.87 x 1.36 x 0.82,Idle Hop,Mutant tomato of the Strategic Reserve
+models/creatures/pumpkin_king.glb,creatures,pumpkin_king,1584,318,3.15 x 2.43 x 1.93,Idle Walk Strike,"Regele Dovleac, the Pumpkin King, lord of the mutant vegetables of the Strategic Reserve"
+models/creatures/chicken.glb,creatures,chicken,84,26,0.20 x 0.54 x 0.48,Idle Walk Peck,Chicken with places to be
+models/creatures/dog.glb,creatures,dog,120,34,0.26 x 0.75 x 1.04,Idle Excited Bark,Village dog with opinions
+models/creatures/horse_fulger.glb,creatures,horse_fulger,204,106,0.62 x 2.44 x 1.86,Idle Walk,"Fulger, son of Fulger (the cart is in vehicles/)"
+models/creatures/rabid_dog.glb,creatures,rabid_dog,728,170,0.37 x 0.88 x 1.50,Idle Walk Run Bite,"A rabid dog of the night: three of them come out of the dark, foaming, with red eyes. Mărsia's lead duct does them half as much again. Clips: Idle, Walk, Run, Bite"
+models/creatures/crow_aurica.glb,creatures,crow_aurica,370,93,0.28 x 0.46 x 0.51,Fly Perch Hop,"Aurica, the hooded crow of Moș Iancu, who steals small shiny metal things for whoever feeds her. Clips: Fly (wings), Perch (wings folded, head turning), Hop"
+textures/faces/vasile.png,textures,vasile,,0,32×32 px,,Villager face (32×32)
+textures/faces/maria.png,textures,maria,,0,32×32 px,,Villager face (32×32)
+textures/faces/floarea.png,textures,floarea,,0,32×32 px,,Villager face (32×32)
+textures/faces/gica.png,textures,gica,,0,32×32 px,,Villager face (32×32)
+textures/faces/ionel.png,textures,ionel,,0,32×32 px,,Villager face (32×32)
+textures/faces/primar.png,textures,primar,,0,32×32 px,,Villager face (32×32)
+textures/faces/mirela.png,textures,mirela,,0,32×32 px,,Villager face (32×32)
+textures/faces/leni.png,textures,leni,,0,32×32 px,,Villager face (32×32)
+textures/faces/bebe.png,textures,bebe,,0,32×32 px,,Villager face (32×32)
+textures/faces/mache.png,textures,mache,,0,32×32 px,,Villager face (32×32)
+textures/faces/gelu.png,textures,gelu,,0,32×32 px,,Villager face (32×32)
+textures/faces/costel.png,textures,costel,,0,32×32 px,,Villager face (32×32)
+textures/faces/ceapa.png,textures,ceapa,,0,32×32 px,,Villager face (32×32)
+textures/faces/mitica.png,textures,mitica,,0,32×32 px,,Villager face (32×32)
+textures/faces/tache.png,textures,tache,,0,32×32 px,,Villager face (32×32)
+textures/faces/veta.png,textures,veta,,0,32×32 px,,Villager face (32×32)
+textures/faces/ileana.png,textures,ileana,,0,32×32 px,,Villager face (32×32)
+textures/faces/geta.png,textures,geta,,0,32×32 px,,Villager face (32×32)
+textures/faces/sandu.png,textures,sandu,,0,32×32 px,,Villager face (32×32)
+textures/faces/pantelimon.png,textures,pantelimon,,0,32×32 px,,Villager face (32×32)
+textures/faces/lenuta.png,textures,lenuta,,0,32×32 px,,Villager face (32×32)
+textures/faces/paznic.png,textures,paznic,,0,32×32 px,,Villager face (32×32)
+textures/faces/silviu.png,textures,silviu,,0,32×32 px,,Villager face (32×32)
+textures/faces/ilarion.png,textures,ilarion,,0,32×32 px,,Villager face (32×32)
+textures/faces/borcan.png,textures,borcan,,0,32×32 px,,Villager face (32×32)
+textures/faces/paftenie.png,textures,paftenie,,0,32×32 px,,Villager face (32×32)
+textures/faces/chiril.png,textures,chiril,,0,32×32 px,,Villager face (32×32)
+textures/faces/haralambie.png,textures,haralambie,,0,32×32 px,,Villager face (32×32)
+textures/faces/nuya.png,textures,nuya,,0,32×32 px,,Villager face (32×32)
+textures/faces/ilie.png,textures,ilie,,0,32×32 px,,Villager face (32×32)
+textures/faces/bula.png,textures,bula,,0,32×32 px,,Villager face (32×32)
+textures/faces/profesoara.png,textures,profesoara,,0,32×32 px,,Villager face (32×32)
+textures/faces/ionut.png,textures,ionut,,0,32×32 px,,Villager face (32×32)
+textures/faces/maricica.png,textures,maricica,,0,32×32 px,,Villager face (32×32)
+textures/faces/gigel.png,textures,gigel,,0,32×32 px,,Villager face (32×32)
+textures/faces/dorel.png,textures,dorel,,0,32×32 px,,Villager face (32×32)
+textures/faces/remus.png,textures,remus,,0,32×32 px,,Villager face (32×32)
+textures/faces/mihai.png,textures,mihai,,0,32×32 px,,Villager face (32×32)
+textures/faces/viorica.png,textures,viorica,,0,32×32 px,,Villager face (32×32)
+textures/faces/florica.png,textures,florica,,0,32×32 px,,Villager face (32×32)
+textures/faces/pavel.png,textures,pavel,,0,32×32 px,,Villager face (32×32)
+textures/faces/relu.png,textures,relu,,0,32×32 px,,Villager face (32×32)
+textures/faces/feri.png,textures,feri,,0,32×32 px,,Villager face (32×32)
+textures/faces/aurel.png,textures,aurel,,0,32×32 px,,Villager face (32×32)
+textures/faces/nelu.png,textures,nelu,,0,32×32 px,,Villager face (32×32)
+textures/faces/fanel.png,textures,fanel,,0,32×32 px,,Villager face (32×32)
+textures/faces/iancu.png,textures,iancu,,0,32×32 px,,Villager face (32×32)
+textures/faces/iancut_turbo.png,textures,iancut_turbo,,0,32×32 px,,Villager face (32×32)
+textures/faces/claudiu_v_todor.png,textures,claudiu_v_todor,,0,32×32 px,,Villager face (32×32)
+textures/faces/cipcip.png,textures,cipcip,,0,32×32 px,,Villager face (32×32)
+textures/faces/marsia.png,textures,marsia,,0,32×32 px,,Villager face (32×32)
+textures/faces/fasolica.png,textures,fasolica,,0,32×32 px,,Villager face (32×32)
+textures/faces/iahnie.png,textures,iahnie,,0,32×32 px,,Villager face (32×32)
+textures/faces/pastaie.png,textures,pastaie,,0,32×32 px,,Villager face (32×32)
+textures/faces/galbior.png,textures,galbior,,0,32×32 px,,Villager face (32×32)
+textures/faces/ghebe.png,textures,ghebe,,0,32×32 px,,Villager face (32×32)
+textures/faces/zbarciog.png,textures,zbarciog,,0,32×32 px,,Villager face (32×32)
+textures/faces/fasolar.png,textures,fasolar,,0,32×32 px,,Villager face (32×32)
+textures/faces/hribu.png,textures,hribu,,0,32×32 px,,Villager face (32×32)
+textures/faces/vanatoru.png,textures,vanatoru,,0,32×32 px,,Villager face (32×32)
+textures/faces/sofica.png,textures,sofica,,0,32×32 px,,Villager face (32×32)
+textures/faces/marin.png,textures,marin,,0,32×32 px,,Villager face (32×32)
+textures/faces/lili.png,textures,lili,,0,32×32 px,,Villager face (32×32)
+textures/faces/gheri.png,textures,gheri,,0,32×32 px,,Villager face (32×32)
+textures/faces/iuga.png,textures,iuga,,0,32×32 px,,Villager face (32×32)
+textures/faces/rodica.png,textures,rodica,,0,32×32 px,,Villager face (32×32)
+textures/faces/tinel.png,textures,tinel,,0,32×32 px,,Villager face (32×32)
+textures/faces/petrisor.png,textures,petrisor,,0,32×32 px,,Villager face (32×32)
+textures/faces/gogonea.png,textures,gogonea,,0,32×32 px,,Villager face (32×32)
+textures/faces/patlagel.png,textures,patlagel,,0,32×32 px,,Villager face (32×32)
+textures/faces/gogu.png,textures,gogu,,0,32×32 px,,Villager face (32×32)
+textures/faces/rozalia.png,textures,rozalia,,0,32×32 px,,Villager face (32×32)
+textures/faces/parvu.png,textures,parvu,,0,32×32 px,,Villager face (32×32)
+textures/faces/ghita.png,textures,ghita,,0,32×32 px,,Villager face (32×32)
+textures/faces/saveta.png,textures,saveta,,0,32×32 px,,Villager face (32×32)
+textures/faces/bujor.png,textures,bujor,,0,32×32 px,,Villager face (32×32)
+textures/faces/marius.png,textures,marius,,0,32×32 px,,Villager face (32×32)
+textures/faces/andreea.png,textures,andreea,,0,32×32 px,,Villager face (32×32)
+textures/faces/darius.png,textures,darius,,0,32×32 px,,Villager face (32×32)
+textures/faces/zenovie.png,textures,zenovie,,0,32×32 px,,Villager face (32×32)
+textures/faces/iosif.png,textures,iosif,,0,32×32 px,,Villager face (32×32)
+textures/faces/police_vasilache.png,textures,police_vasilache,,0,32×32 px,,Villager face (32×32)
+textures/faces/police_ciupitu.png,textures,police_ciupitu,,0,32×32 px,,Villager face (32×32)
+textures/faces/paramedic_florin.png,textures,paramedic_florin,,0,32×32 px,,Villager face (32×32)
+textures/faces/ambulance_driver_costica.png,textures,ambulance_driver_costica,,0,32×32 px,,Villager face (32×32)
+textures/faces/fireman_stinga.png,textures,fireman_stinga,,0,32×32 px,,Villager face (32×32)
+textures/faces/fireman_udrea.png,textures,fireman_udrea,,0,32×32 px,,Villager face (32×32)
+textures/faces/gendarme_scutaru.png,textures,gendarme_scutaru,,0,32×32 px,,Villager face (32×32)
+textures/faces/gendarme_bastonescu.png,textures,gendarme_bastonescu,,0,32×32 px,,Villager face (32×32)
+textures/faces/gendarme_pumnea.png,textures,gendarme_pumnea,,0,32×32 px,,Villager face (32×32)
+textures/faces/gendarme_ciomag.png,textures,gendarme_ciomag,,0,32×32 px,,Villager face (32×32)
+textures/faces/ghipsaru.png,textures,ghipsaru,,0,32×32 px,,Villager face (32×32)
+textures/faces/tamara.png,textures,tamara,,0,32×32 px,,Villager face (32×32)
+textures/faces/fanica.png,textures,fanica,,0,32×32 px,,Villager face (32×32)
+models/buildings/house_gica.glb,buildings,house_gica,742,144,10.00 x 7.75 x 9.80,,"Village house (lot ""gica"")"
+models/buildings/house_floarea.glb,buildings,house_floarea,622,125,12.00 x 7.95 x 10.30,,"Village house (lot ""floarea"")"
+models/buildings/house_maria.glb,buildings,house_maria,686,134,11.00 x 7.75 x 9.80,,"Village house (lot ""maria"")"
+models/buildings/house_ileana.glb,buildings,house_ileana,454,96,10.00 x 7.75 x 8.47,,"Village house (lot ""ileana"")"
+models/buildings/house_abandoned.glb,buildings,house_abandoned,518,105,9.00 x 7.55 x 7.97,,"Village house (lot ""abandoned"")"
+models/buildings/house_veta.glb,buildings,house_veta,598,123,9.50 x 7.75 x 9.80,,"Village house (lot ""veta"")"
+models/buildings/house_pantelimon.glb,buildings,house_pantelimon,662,135,10.00 x 7.75 x 8.47,,"Village house (lot ""pantelimon"")"
+models/buildings/house_ionel.glb,buildings,house_ionel,454,96,10.00 x 7.75 x 8.47,,"Village house (lot ""ionel"")"
+models/buildings/house_vasile.glb,buildings,house_vasile,806,152,10.96 x 7.75 x 9.80,,"Village house (lot ""vasile"")"
+models/buildings/house_mitica.glb,buildings,house_mitica,662,132,10.00 x 7.75 x 9.80,,"Village house (lot ""mitica"")"
+models/buildings/house_tache.glb,buildings,house_tache,598,122,10.00 x 7.75 x 9.80,,"Village house (lot ""tache"")"
+models/buildings/house_geta.glb,buildings,house_geta,598,127,9.50 x 7.75 x 8.47,,"Village house (lot ""geta"")"
+models/buildings/house_westS1.glb,buildings,house_westS1,598,123,9.50 x 7.75 x 8.47,,"Village house (lot ""westS1"")"
+models/buildings/house_westN2.glb,buildings,house_westN2,598,122,10.00 x 7.75 x 8.47,,"Village house (lot ""westN2"")"
+models/buildings/house_westS2.glb,buildings,house_westS2,662,135,10.00 x 7.75 x 8.47,,"Village house (lot ""westS2"")"
+models/buildings/house_primar.glb,buildings,house_primar,1152,192,11.46 x 10.70 x 8.97,,"Village house (lot ""primar"")"
+models/buildings/house_eastN2.glb,buildings,house_eastN2,662,132,10.00 x 7.75 x 8.47,,"Village house (lot ""eastN2"")"
+models/buildings/house_eastS2.glb,buildings,house_eastS2,454,97,10.00 x 7.75 x 8.47,,"Village house (lot ""eastS2"")"
+models/buildings/tavern_hanul_borcanul_de_aur.glb,buildings,tavern_hanul_borcanul_de_aur,2690,394,15.00 x 9.20 x 15.90,,"Inn with terrace, neon sign and beer crates"
+models/buildings/shop_magazin_mixt.glb,buildings,shop_magazin_mixt,736,160,13.00 x 7.43 x 11.19,,General store with freezer and plastic furniture
+models/buildings/town_hall_primaria.glb,buildings,town_hall_primaria,2044,321,15.00 x 12.20 x 12.56,,Town hall with balcony and flags
+models/buildings/block_of_flats_bloc_a1.glb,buildings,block_of_flats_bloc_a1,2790,390,16.40 x 13.60 x 11.31,,Four-storey block with improvised balconies
+models/buildings/culture_house_camin_cultural.glb,buildings,culture_house_camin_cultural,250,76,16.80 x 8.13 x 14.46,,Socialist culture house with portico
+models/buildings/village_church.glb,buildings,village_church,608,109,10.33 x 21.30 x 24.40,,Church with bell tower (door faces +Z)
+models/buildings/mansion_of_domnul_sandu.glb,buildings,mansion_of_domnul_sandu,2458,345,17.00 x 13.40 x 17.30,,Palace with columns and golden lions
+models/buildings/dr_ceapa_tower.glb,buildings,dr_ceapa_tower,354,83,7.40 x 17.50 x 7.40,,Stone tower with satellite dishes
+models/buildings/costel_tyre_garage.glb,buildings,costel_tyre_garage,650,119,13.50 x 4.77 x 11.66,,Tyre shop with its yard clutter (the Dacia on blocks is in vehicles/)
+models/buildings/ceaunari_forge.glb,buildings,ceaunari_forge,4306,574,4.90 x 3.03 x 4.68,,"The forge of the Ceaunari: lean-to, hearth, bellows, anvil, sand moulds and finished pots"
+models/buildings/unfinished_brick_house.glb,buildings,unfinished_brick_house,504,94,12.90 x 5.25 x 8.31,,"Two floors started, rebar included"
+models/buildings/unfinished_brick_house_2.glb,buildings,unfinished_brick_house_2,480,92,13.90 x 5.25 x 8.31,,Ground floor only
+models/buildings/newspaper_kiosk.glb,buildings,newspaper_kiosk,40,20,3.90 x 2.57 x 3.25,,"Kiosk: newspapers, cigarettes, seeds"
+models/buildings/generator_shed.glb,buildings,generator_shed,160,52,4.90 x 2.80 x 3.89,,The communal generator of 1981
+models/buildings/monastery_archive.glb,buildings,monastery_archive,722,127,14.00 x 7.03 x 8.47,,Monastery building (archive)
+models/buildings/monastery_refectory.glb,buildings,monastery_refectory,1190,195,16.00 x 8.20 x 10.59,,Monastery building with porch (refectory)
+models/buildings/monastery_chilii.glb,buildings,monastery_chilii,624,126,16.60 x 7.28 x 6.67,,"The long house of the monks' cells behind the monastery church (one door, a wide corridor inside: interiors/monastery_chilii.glb)"
+models/buildings/shed.glb,buildings,shed,72,24,3.60 x 3.21 x 3.23,,Garden shed
+models/buildings/stable.glb,buildings,stable,72,23,6.60 x 4.13 x 4.73,,Stable
+models/buildings/outhouse.glb,buildings,outhouse,48,19,1.40 x 2.29 x 1.40,,The outdoor toilet
+models/buildings/chicken_coop.glb,buildings,chicken_coop,66,23,3.00 x 1.79 x 3.59,,Chicken coop
+models/buildings/bus_stop_shelter.glb,buildings,bus_stop_shelter,1392,181,4.60 x 2.87 x 2.31,,Rural bus stop
+models/buildings/water_tower.glb,buildings,water_tower,282,53,7.20 x 22.10 x 7.20,,Factory water tower
+models/buildings/radio_mast.glb,buildings,radio_mast,144,39,7.95 x 44.61 x 2.90,,Radio mast
+models/buildings/transformer.glb,buildings,transformer,122,34,2.37 x 7.00 x 0.80,,Electrical transformer
+models/buildings/police_post.glb,buildings,police_post,738,168,7.50 x 6.22 x 8.11,,The police post of Borcanu de Jos (its cell of fence wire is in interiors/police.glb)
+models/buildings/school.glb,buildings,school,690,157,15.00 x 8.60 x 9.47,,"Școala Gimnazială «Ion Borcănescu»: one classroom, a bell"
+models/buildings/bank_cor.glb,buildings,bank_cor,646,161,10.00 x 7.60 x 9.47,,"Bank-Cor, the bank whose clerks sing (glass front, broken cash machine)"
+models/buildings/church_borcanu_de_sus.glb,buildings,church_borcanu_de_sus,566,108,6.74 x 22.70 x 16.00,,"The church of Borcanu de Sus, whose tower is one and a half metres taller than the one down the valley"
+models/buildings/townhall_borcanu_de_sus.glb,buildings,townhall_borcanu_de_sus,1904,319,13.00 x 10.70 x 11.46,,"The townhall of Borcanu de Sus, abandoned since 1994: boarded windows, rusted sign, a birch in the gutter"
+models/buildings/clinic_dispensar_uman.glb,buildings,clinic_dispensar_uman,666,145,11.00 x 7.90 x 9.01,,"The small clinic of Borcanu de Sus, with the bench and the nurse's bicycle"
+models/buildings/tower_of_the_bean_turnul_fasolei.glb,buildings,tower_of_the_bean_turnul_fasolei,1258,213,6.30 x 11.30 x 6.95,,"Turnul Fasolei, the tower of the Bean Zacuscari: stone, a green band with white beans, merlons, the Grand Bean's balcony and the flag; 11.15 m to the top of the flagpole, under the 11.7 m of Bloc A1 (door faces +Z)"
+models/buildings/tower_of_the_mushroom_turnul_ciupercii.glb,buildings,tower_of_the_mushroom_turnul_ciupercii,1930,262,9.90 x 11.10 x 10.00,,"Turnul Ciupercii, the tower of the Mushroom Zacuscari: a porcini 10.95 m tall, round windows on two floors (door faces +Z)"
+models/buildings/welding_atelier_marsia.glb,buildings,welding_atelier_marsia,2106,324,8.80 x 3.78 x 7.61,,"Atelier de Sudură Mărsia, behind the abandoned townhall of Borcanu de Sus: the brick shed with its tin roof and open doors, the bench and vise, the anvil, the gate on its trestles, the welding machine and its bottles, a finished gate and the scrap (doors face +Z)"
+models/buildings/ghereta_lui_gheri.glb,buildings,ghereta_lui_gheri,1114,198,3.11 x 3.25 x 2.50,,"Ghereta lui Gheri: the shawarma kiosk of the village square, window and counter to the front (+Z), the spit inside, the name in neon"
+models/buildings/party_hq_plm.glb,buildings,party_hq_plm,1772,332,13.52 x 7.10 x 9.61,,"Sediul Partidului Liberal Muncitoresc, the Mayor's party, on the north side of Ulița Prunilor: cream walls with an orange band, a hipped tin roof, the sign, the plaque, the ladle-and-hammer emblem, the posters («VOTAȚI PĂTLĂGEANU!»), the slogans on the side walls, a bench and the orange flag (front faces +Z; its inside is interiors/plm.glb)"
+models/buildings/party_hq_pnm.glb,buildings,party_hq_pnm,1902,344,10.97 x 8.00 x 8.91,,"Sediul Partidului Național Muncitoresc of Căpitan (r.) Claudiu V. Todor, across the lane from the PLM: grey-green walls, a dark green band, barred windows, the sign, the plaque, the eagle-with-a-jar emblem, the posters («ORDINE. DISCIPLINĂ. ASFALT.»), the «V. DE LA VICTORIE» and the green flag (front faces +Z; its inside is interiors/pnm.glb)"
+models/buildings/tunel_borcanu_portal.glb,buildings,tunel_borcanu_portal,598,98,14.80 x 10.55 x 11.20,,"Tunelul Borcanu (1974): the portal — headwall with the arch ring, pilasters, coping and the name — the lining of the first 8.6 m (darker inwards, per vertex), the floor and the walkways. The face looks along +Z and the tunnel runs back along -Z; the road is at the level of the bottom of the opening"
+models/buildings/sapca_shop.glb,buildings,sapca_shop,916,189,12.30 x 6.53 x 10.70,,"The Șapca, the franchise shop of Doamna Rodica Pătlăgeanu on Aleea Prosperității: white panels with a red band, a glass front with posters, a canopy, the name in red, the slogans on the side walls, the back door «INTRAREA MĂRFII — NOAPTEA», and on the flat roof the giant red cap with the tomato (front faces +Z; its inside is interiors/sapca.glb)"
+models/buildings/conac_iuga.glb,buildings,conac_iuga,2486,364,16.00 x 12.20 x 12.31,,"Conacul Iuga, the manor of Mădălina Iuga on her plateau: two storeys, cream walls with a red band, green shutters, a hipped tile roof, the porch on two columns and over it the balcony with its balustrade and the red cloth with the tomato (front faces +Z; its inside is interiors/conac_iuga.glb)"
+models/buildings/glasshouse_iuga.glb,buildings,glasshouse_iuga,5882,725,18.08 x 3.83 x 7.06,,"One of the two glasshouses of the plateau: a brick base, a white iron frame, glass, and four rows of staked tomato plants inside"
+models/buildings/benzinaria_kiosk.glb,buildings,benzinaria_kiosk,166,84,6.50 x 3.82 x 5.82,,"The kiosk of Benzinăria lui Petrișor: white with a blue band, a glass door and window with the Roșiitas and «Lozul cel Mare» posters, the name over the front (front faces +Z; its inside is interiors/benzinarie.glb)"
+models/props/fence_boards.glb,props,fence_boards,96,21,4.46 x 1.62 x 0.14,,"Board fence section, 4.4 m"
+models/props/fence_picket.glb,props,fence_picket,28,14,4.46 x 1.62 x 0.11,,"Picket fence section, 4.4 m"
+models/props/fence_wattle.glb,props,fence_wattle,48,18,4.46 x 1.62 x 0.12,,"Woven branch fence section, 4.4 m"
+models/props/fence_wire.glb,props,fence_wire,52,12,4.43 x 1.41 x 0.07,,"Wire mesh fence section, 4.4 m"
+models/props/fence_metal.glb,props,fence_metal,48,14,4.43 x 1.65 x 0.07,,"Painted metal sheet fence section, 4.4 m"
+models/props/fence_concrete.glb,props,fence_concrete,48,13,4.50 x 1.95 x 0.20,,"Concrete fence section, 4.4 m"
+models/props/gate_carved_wooden.glb,props,gate_carved_wooden,204,41,5.50 x 3.98 x 1.83,,Carved wooden gate with a little roof
+models/props/gate_metal.glb,props,gate_metal,48,14,3.72 x 1.80 x 1.63,,Metal yard gate
+models/props/well.glb,props,well,212,42,2.00 x 3.28 x 1.64,,Well with roof and crank
+models/props/well_tin_roof.glb,props,well_tin_roof,212,47,2.00 x 3.28 x 1.64,,Well with a tin roof
+models/props/sweep_well_cumpana.glb,props,sweep_well_cumpana,152,35,7.06 x 5.60 x 1.50,,Sweep well (cumpănă)
+models/props/bench.glb,props,bench,48,14,1.80 x 1.00 x 0.45,,Bench
+models/props/table.glb,props,table,60,18,1.40 x 0.76 x 0.80,,Garden table
+models/props/plastic_chair.glb,props,plastic_chair,96,17,0.49 x 0.90 x 0.48,,Plastic chair
+models/props/plastic_table_umbrella.glb,props,plastic_table_umbrella,124,19,2.60 x 2.45 x 2.60,,Plastic table with umbrella
+models/props/barrel.glb,props,barrel,108,21,0.60 x 0.85 x 0.59,,Barrel
+models/props/barrel_blue.glb,props,barrel_blue,108,21,0.60 x 0.85 x 0.59,,Barrel (blue)
+models/props/crate.glb,props,crate,12,9,0.60 x 0.45 x 0.60,,Wooden crate
+models/props/sack.glb,props,sack,44,10,0.54 x 0.81 x 0.46,,Sack
+models/props/jar_prop.glb,props,jar_prop,96,14,0.15 x 0.19 x 0.15,,Jar of zacuscă (scenery)
+models/props/demijohn_damigeana.glb,props,demijohn_damigeana,252,35,0.61 x 0.70 x 0.64,,Demijohn
+models/props/woodpile.glb,props,woodpile,60,27,2.90 x 1.85 x 1.39,,Woodpile
+models/props/haystack.glb,props,haystack,70,22,2.66 x 3.60 x 2.62,,Haystack
+models/props/wayside_cross_troita.glb,props,wayside_cross_troita,130,43,1.80 x 3.93 x 1.04,,Roadside cross with a small roof
+models/props/scarecrow.glb,props,scarecrow,136,29,1.75 x 2.40 x 0.60,,Scarecrow
+models/props/laundry_line.glb,props,laundry_line,96,14,5.06 x 2.12 x 0.06,,Laundry line with washing
+models/props/tyre_stack.glb,props,tyre_stack,160,21,0.73 x 0.80 x 0.72,,Stack of tyres
+models/props/brick_pile.glb,props,brick_pile,24,12,1.50 x 0.74 x 1.10,,Pile of bricks
+models/props/bathtub_trough.glb,props,bathtub_trough,72,13,1.60 x 0.60 x 0.70,,Old bathtub used as a trough
+models/props/beehive.glb,props,beehive,36,16,0.62 x 0.87 x 0.62,,Beehive
+models/props/tombstone.glb,props,tombstone,24,11,0.70 x 0.90 x 1.62,,Tombstone
+models/props/tombstone_cross.glb,props,tombstone_cross,24,10,0.60 x 1.20 x 0.08,,Grave cross
+models/props/rock.glb,props,rock,20,10,2.25 x 1.28 x 1.87,,Rock
+models/props/log.glb,props,log,28,8,3.00 x 0.55 x 0.53,,Log
+models/props/stump.glb,props,stump,56,14,0.74 x 0.47 x 0.72,,Tree stump
+models/props/electric_pole_lamp.glb,props,electric_pole_lamp,120,24,1.40 x 8.50 x 1.71,,Wooden electricity pole with street lamp
+models/props/electric_pole.glb,props,electric_pole,84,18,1.40 x 8.50 x 0.22,,Wooden electricity pole
+models/props/satellite_dish.glb,props,satellite_dish,64,10,0.80 x 0.74 x 0.78,,Satellite dish
+models/props/doghouse.glb,props,doghouse,60,17,1.30 x 1.18 x 1.24,,Doghouse
+models/props/grapevine_pergola.glb,props,grapevine_pergola,404,72,4.76 x 2.85 x 4.55,,Grapevine arbour
+models/props/notice_board.glb,props,notice_board,60,18,2.30 x 2.16 x 0.36,,Village notice board
+models/props/statue_ion_borcanescu.glb,props,statue_ion_borcanescu,350,88,3.20 x 6.57 x 3.20,,Statue of Ion Borcănescu holding the Jar aloft
+models/props/bridge.glb,props,bridge,312,55,7.50 x 7.70 x 26.08,,"Concrete road bridge, 26 m"
+models/props/cauldron.glb,props,cauldron,396,64,2.54 x 2.27 x 2.45,,The cauldron of the Great Boiling
+models/props/campfire.glb,props,campfire,168,41,1.35 x 0.37 x 1.37,,Campfire
+models/props/village_sign.glb,props,village_sign,38,19,1.84 x 2.05 x 0.08,,Village name sign
+models/props/road_sign_monastery.glb,props,road_sign_monastery,38,24,1.94 x 2.05 x 0.08,,Road sign
+models/props/road_sign_asphalt_promise.glb,props,road_sign_asphalt_promise,38,20,1.54 x 2.05 x 0.08,,The sign of hope
+models/props/nuya_boombox.glb,props,nuya_boombox,560,74,0.74 x 0.78 x 0.23,,"Nuya's boom box, finest 1994 vintage (front faces +Z)"
+models/props/racituri_stand.glb,props,racituri_stand,1022,136,0.86 x 1.40 x 0.90,,"Nuya's folding table: five bowls of răcituri, garlic and the price"
+models/props/tent_ridge_patched.glb,props,tent_ridge_patched,280,45,4.11 x 1.88 x 5.21,,"Ridge tent of the Ceaunari, patched with every colour they had"
+models/props/tent_bell_patched.glb,props,tent_bell_patched,422,61,6.30 x 3.20 x 6.30,,"Round bell tent of the Ceaunari, patched"
+models/props/ceaunari_stall.glb,props,ceaunari_stall,2056,289,5.03 x 2.60 x 3.50,,"The stall by the road: ceaune in cast iron, copper, stainless steel, silver and gold"
+models/props/ceaunari_pot_rack.glb,props,ceaunari_pot_rack,2210,284,3.80 x 2.86 x 0.61,,A frame hung with pots of every size
+models/props/ceaun_over_the_fire.glb,props,ceaun_over_the_fire,700,114,1.88 x 2.24 x 1.77,,"The big cast-iron ceaun on its tripod over the fire, full of zacuscă"
+models/props/scrap_heap.glb,props,scrap_heap,430,74,2.85 x 1.48 x 1.70,,Scrap metal waiting to become pots
+models/props/ceaune_five_metals.glb,props,ceaune_five_metals,1740,210,2.46 x 0.41 x 0.40,,"Ceaune in the five metals: cast iron, copper, stainless steel, silver, gold"
+models/props/street_name_pole.glb,props,street_name_pole,144,37,1.63 x 3.05 x 1.41,,"Street-name pole: blue plates with white letters, readable from both sides"
+models/props/house_number_plate.glb,props,house_number_plate,14,7,0.35 x 0.26 x 0.01,,The blue house-number plate with the little tricolour
+models/props/garden_bed_mixed.glb,props,garden_bed_mixed,444,73,5.25 x 1.20 x 1.83,,Vegetable bed (mixed)
+models/props/garden_bed_pepper.glb,props,garden_bed_pepper,560,81,5.18 x 0.37 x 1.77,,Vegetable bed (pepper)
+models/props/garden_bed_eggplant.glb,props,garden_bed_eggplant,560,81,5.25 x 0.45 x 1.81,,Vegetable bed (eggplant)
+models/props/garden_bed_onion.glb,props,garden_bed_onion,336,50,5.30 x 0.40 x 1.50,,Vegetable bed (onion)
+models/props/garden_bed_tomato.glb,props,garden_bed_tomato,648,100,5.26 x 1.20 x 1.83,,Vegetable bed (tomato)
+models/props/concrete_mixer.glb,props,concrete_mixer,768,104,1.06 x 1.38 x 2.40,,"The betonieră of Cip-Cip: orange drum (tilted as it turns), red frame, motor, tow bar and the cable to somebody's socket"
+models/props/wheelbarrow_with_sand.glb,props,wheelbarrow_with_sand,132,27,0.81 x 0.65 x 1.65,,Wheelbarrow with a load of sand
+models/props/wheelbarrow.glb,props,wheelbarrow,112,18,0.81 x 0.64 x 1.65,,"Wheelbarrow, empty"
+models/props/mortar_tub.glb,props,mortar_tub,36,13,0.90 x 0.24 x 0.62,,Black mortar tub with a trowel in it
+models/props/sand_heap.glb,props,sand_heap,72,15,2.01 x 0.72 x 1.98,,Heap of sand
+models/props/gravel_heap.glb,props,gravel_heap,72,15,1.41 x 0.45 x 1.38,,Heap of gravel
+models/props/fresh_brick_wall.glb,props,fresh_brick_wall,96,22,4.50 x 1.44 x 0.25,,"A wall of fresh brick, stepped where today's work stops, mortar on top, 4.5 m"
+models/props/brick_fence_pillar_finished.glb,props,brick_fence_pillar_finished,32,12,0.50 x 1.97 x 0.50,,Brick fence pillar with its concrete cap
+models/props/brick_fence_pillar_unfinished.glb,props,brick_fence_pillar_unfinished,12,4,0.42 x 1.00 x 0.42,,"Brick fence pillar, half built"
+models/props/building_site_board.glb,props,building_site_board,38,26,1.94 x 2.90 x 0.10,,"The building permit board of Strada Principală 7, kept up to date since 1998"
+models/props/radio_on_a_bucket.glb,props,radio_on_a_bucket,440,60,0.69 x 1.08 x 0.41,,Cip-Cip's lunch radio on an upturned bucket
+models/props/welding_machine.glb,props,welding_machine,140,21,0.50 x 0.79 x 0.41,,Mărsia's welding machine
+models/props/gas_bottles.glb,props,gas_bottles,168,24,0.59 x 1.32 x 0.32,,Oxygen and acetylene bottles
+models/props/iron_gate_on_trestles.glb,props,iron_gate_on_trestles,668,94,2.60 x 0.81 x 1.35,,"A gate for a good family, lying on two trestles, being welded"
+models/props/iron_gate.glb,props,iron_gate,512,64,2.10 x 1.50 x 0.05,,"A finished iron gate with curls, 2.1 m"
+models/props/bat_rack.glb,props,bat_rack,148,27,1.20 x 0.98 x 0.40,,"A rack of bats with green grips, by the door of the Bean tower"
+models/props/bean_poles_teepee.glb,props,bean_poles_teepee,444,75,0.96 x 2.20 x 1.01,,Beans climbing a teepee of poles
+models/props/mushroom_drying_rack.glb,props,mushroom_drying_rack,456,73,1.80 x 1.02 x 0.80,,Mushrooms drying on a wicker rack
+models/props/log_with_mushrooms.glb,props,log_with_mushrooms,268,40,1.80 x 0.65 x 0.53,,A log with mushrooms growing out of it
+models/props/tower_banner_bean.glb,props,tower_banner_bean,2,6,1.50 x 1.05 x 0.00,,The banner of the Bean Zacuscari
+models/props/tower_banner_mushroom.glb,props,tower_banner_mushroom,2,6,1.50 x 1.05 x 0.00,,The banner of the Mushroom Zacuscari
+models/props/beer_crate_soapbox.glb,props,beer_crate_soapbox,324,45,0.43 x 0.41 x 0.34,,The beer crate the president of the Liga Anti-Roșie stands on
+models/props/protest_banner_liga_anti_rosie.glb,props,protest_banner_liga_anti_rosie,40,57,5.06 x 2.66 x 0.06,,LIGA ANTI-ROȘIE · ZACUSCA FĂRĂ ROȘII! — the banner on two poles
+models/props/leaflet_table.glb,props,leaflet_table,110,23,0.90 x 1.00 x 0.55,,Folding table with leaflets and the donations box
+models/props/zacusca_stand_fasole.glb,props,zacusca_stand_fasole,1352,208,3.33 x 3.55 x 1.50,,"The stand of the Clanul Fasolarilor: Zacuscă de Fasole (open, with its jars and flag; the seller stands behind it, -Z)"
+models/props/zacusca_stand_ciuperci.glb,props,zacusca_stand_ciuperci,1352,210,3.33 x 3.55 x 1.50,,"The stand of the Clanul Ciupercarilor: Zacuscă de Ciuperci (open, with its jars and flag)"
+models/props/zacusca_stand_closed.glb,props,zacusca_stand_closed,186,61,2.70 x 2.83 x 1.50,,"A clan stand, closed: tarpaulin over the counter and the note with the hours"
+models/props/standing_table_red.glb,props,standing_table_red,152,20,0.74 x 1.09 x 0.76,,"A high round table for eating standing up, by the kiosk"
+models/props/street_bin_green.glb,props,street_bin_green,36,7,0.54 x 0.97 x 0.54,,A green street bin
+models/props/emblem_plm.glb,props,emblem_plm,316,40,1.00 x 1.00 x 0.08,,"The emblem of the Partidul Liberal Muncitoresc: a soup ladle and a hammer, crossed, gold on an orange disc 1 m across (faces +Z)"
+models/props/emblem_pnm.glb,props,emblem_pnm,360,47,1.00 x 1.00 x 0.12,,"The emblem of the Partidul Național Muncitoresc: an eagle holding a jar, gold on a green disc 1 m across (faces +Z)"
+models/props/flag_plm.glb,props,flag_plm,696,88,1.69 x 6.47 x 0.18,,"The orange flag of the PLM on its 6.2 m pole, the emblem on both faces"
+models/props/flag_pnm.glb,props,flag_pnm,784,100,1.69 x 6.47 x 0.22,,"The green flag of the PNM on its 6.2 m pole, the emblem on both faces"
+models/props/street_lamp_post.glb,props,street_lamp_post,124,24,0.42 x 6.55 x 1.84,,"A street lamp of the Iluminat Public of 2009: galvanised post on a concrete foot, the arm and the lamp head out over the road (+Z); the glass glows with the lamp (night) material"
+models/props/street_lantern_square.glb,props,street_lantern_square,272,39,0.37 x 4.89 x 0.37,,One of the four black lanterns round the square of Borcanu de Jos
+models/props/street_lighting_box.glb,props,street_lighting_box,138,51,2.12 x 1.90 x 0.45,,"The box of the Iluminat Public by the transformer: the cabinet with its photocell, and the blue board of the European project of 2009 (front faces +Z)"
+models/props/sapca_cap_sign.glb,props,sapca_cap_sign,508,65,3.07 x 1.97 x 4.26,,The sign of the Șapca: a red peaked cap 3.1 m across with a white button and a tomato on the front (the peak points +Z)
+models/props/sapca_hotdog_stand.glb,props,sapca_hotdog_stand,496,86,1.92 x 3.36 x 1.92,,"The hot dog stand of the Șapca: a red cart with a grill of goose sausages, tomato rolls, ketchup and muștar cu bulion, under a red and white umbrella (front faces +Z)"
+models/props/tunnel_gate_iuga.glb,props,tunnel_gate_iuga,526,99,12.86 x 8.96 x 9.46,,"A mouth of the old tunnel to the plateau: boulders, a dressed-stone arch with «1947» and a carved onion on the keystone, an iron gate with a padlock, the notices and a lantern (the opening faces +Z)"
+models/props/great_onion.glb,props,great_onion,3224,384,1.95 x 2.91 x 2.00,,"The Great Onion of the Brotherhood of the Onion: eleven painted layers on a frame, cut open on one side, lit from the centre (2.3 m tall)"
+models/props/benzinaria_canopy.glb,props,benzinaria_canopy,546,117,9.16 x 5.00 x 7.52,,"The canopy of Benzinăria lui Petrișor over its pump island: white posts, a blue and yellow edge with the name, and two pumps of 1983 (petrol, red; diesel, green) with glass globes"
+models/props/benzinaria_pump.glb,props,benzinaria_pump,142,24,0.71 x 2.24 x 0.46,,"A petrol pump of 1983, red, with a glass globe, drum dials and the hose on its hook (front faces +Z)"
+models/props/benzinaria_price_board.glb,props,benzinaria_price_board,46,33,1.70 x 4.55 x 0.24,,"The price board of Benzinăria lui Petrișor: petrol 9.000, diesel 8.500, scratch cards 10.000, and Roșiitas ×8"
+models/props/taxi_caxi_stand_sign.glb,props,taxi_caxi_stand_sign,40,28,0.90 x 2.75 x 0.10,,The sign of the Taxi Caxi stand by the church (the sign faces +Z)
+models/props/antena_mare_relay_cabinet.glb,props,antena_mare_relay_cabinet,124,36,1.00 x 2.00 x 0.60,,"The GSM relay cabinet at the foot of the Antena Mare (ZACUSCAFON · RELEU GSM 900), where the amplifier goes back (front faces +Z)"
+models/props/u650_engine_on_pallet.glb,props,u650_engine_on_pallet,220,43,0.80 x 0.80 x 1.00,,"The engine of the U-650 tractor, out of the tractor and on a pallet: on its way into Costel's Dacia («Pe Roțile Ei»)"
+models/props/tunnel_rule_sign.glb,props,tunnel_rule_sign,38,28,1.50 x 1.83 x 0.09,,"The hand-painted sign in front of the rubble in Tunelul Borcanu: ACCES INTERZIS — PERICOL DE SURPARE — excepție: targa Salvării. Over the rubble, only the Salvarea's stretcher (front faces +Z)"
+models/vehicles/bus.glb,vehicles,bus,244,37,2.60 x 3.13 x 9.60,,The rural bus
+models/vehicles/bus_rusted.glb,vehicles,bus_rusted,244,46,2.60 x 3.13 x 9.60,,The bus that never left the forest
+models/vehicles/car_dacia_on_blocks.glb,vehicles,car_dacia_on_blocks,268,54,1.70 x 1.88 x 4.50,,"Costel's Dacia on blocks, beside the Vulcanizare, since 2003 (until «Patru Roți»)"
+models/vehicles/van_ceaunari_red.glb,vehicles,van_ceaunari_red,1436,207,4.23 x 3.17 x 4.98,,"Old van of the Ceaunari, with an awning, a roof rack and a flat tyre"
+models/vehicles/van_ceaunari_blue.glb,vehicles,van_ceaunari_blue,1500,215,4.13 x 3.17 x 4.98,,"Old two-tone van of the Ceaunari, with a satellite dish"
+models/vehicles/van_ceaunari_on_blocks.glb,vehicles,van_ceaunari_on_blocks,722,126,2.06 x 3.17 x 4.98,,The green van that decided to become a house
+models/vehicles/caravan_rulota.glb,vehicles,caravan_rulota,390,83,2.51 x 2.37 x 5.11,,"Caravan on one axle, propped on its drawbar"
+models/vehicles/horse_cart.glb,vehicles,horse_cart,404,70,1.79 x 1.45 x 5.56,,Horse cart with hay (the horse is in creatures/)
+models/vehicles/horse_cart_empty.glb,vehicles,horse_cart_empty,392,61,1.79 x 1.34 x 5.56,,Horse cart
+models/vehicles/tractor.glb,vehicles,tractor,444,58,2.20 x 2.50 x 3.22,,Tractor
+models/vehicles/bicycle.glb,vehicles,bicycle,128,17,0.50 x 0.95 x 1.66,,Bicycle
+models/vehicles/bicycle_rusty.glb,vehicles,bicycle_rusty,128,26,0.50 x 0.95 x 1.66,,Rusty bicycle
+models/vehicles/tricycle_nuya.glb,vehicles,tricycle_nuya,3144,660,1.00 x 2.15 x 2.40,Ride Music,"Nuya's yellow cargo tricycle with the cooler of răcituri and the boom box. Bones: wheels, cranks, speakers. Clips: Ride (2.3 m/s), Music (speakers thump, 128 BPM). Nuya's RideTricycle clip sits him on it."
+models/vehicles/dacia_costel.glb,vehicles,dacia_costel,1896,393,1.89 x 1.62 x 4.55,Drive,"Costel's Dacia 1300, on the road: white gone the colour of old teeth, rust round the arches, plate UR 03 CST, the U-650's engine under the bonnet. Drivable in the game after «Pe Roțile Ei», with the key Costel hands you. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (8 m/s)."
+models/vehicles/car_dacia_floarea_yellow.glb,vehicles,car_dacia_floarea_yellow,1836,372,1.89 x 1.62 x 4.55,Drive,"Dacia 1300, galbenă, plate UR 74 GAL. Drivable in the game with its key: Doamna Floarea keeps its key on her bufet, for when her son comes back from Spain.. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (8 m/s)."
+models/vehicles/car_dacia_mitica_red.glb,vehicles,car_dacia_mitica_red,1836,373,1.89 x 1.62 x 4.55,Drive,"Dacia 1310, roșie, plate UR 40 GRD. Drivable in the game with its key: Nea Mitică keeps its key at home, with the case files of the fence.. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (8 m/s)."
+models/vehicles/car_dacia_vasile.glb,vehicles,car_dacia_vasile,1836,372,1.89 x 1.62 x 4.55,Drive,"Dacia 1300 a lui Vasile, plate UR 11 VSL. Drivable in the game with its key: Its key is in Vasile's house, on the bufet, by the țuică.. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (8 m/s)."
+models/vehicles/car_primar_black.glb,vehicles,car_primar_black,1836,371,1.89 x 1.62 x 4.55,Drive,"Mașina Primarului, plate UR 01 PTL. Drivable in the game with its key: Its key is in the Mayor's safe, at home — and the Mayor's house is always locked. Almost always.. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (8 m/s)."
+models/vehicles/car_dacia_stan.glb,vehicles,car_dacia_stan,1836,373,1.89 x 1.62 x 4.55,Drive,"Dacia 1300 a familiei Stan, plate UR 23 STN. Drivable in the game with its key: Its key is in the Stans' house, and their house is always locked. Almost always.. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (8 m/s)."
+models/vehicles/car_relu_black.glb,vehicles,car_relu_black,1836,372,1.89 x 1.62 x 4.55,Drive,"Mașina neagră a lui Relu, plate UR 13 RAU. Drivable in the game with its key: Relu and Feri keep its key in their house, in Borcanu de Sus, next to the ledger.. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (8 m/s)."
+models/vehicles/car_marius.glb,vehicles,car_marius,1836,372,1.89 x 1.62 x 4.55,Drive,"Mașina lui Marius (din Spania), plate 4417 KLV. Drivable in the game with its key: Its key is with the Stoicas, in Bloc A1, Ap. 5, on the shoe cabinet by the door — and on a Sunday morning the whole bloc is at the Liturgy.. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (8 m/s)."
+models/vehicles/car_politia_post.glb,vehicles,car_politia_post,1892,394,1.89 x 1.85 x 4.55,Drive,"Mașina Poliției, plate MAI 10871. Drivable in the game with its key: Its key is on Agent-șef Bulă's desk, at the police post. Bulă is almost always at the desk.. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (8 m/s)."
+models/vehicles/bicycle_maria.glb,vehicles,bicycle_maria,964,205,0.60 x 1.04 x 1.68,Ride,"A bicycle: Baba Maria's (rusty, with a basket). In the game it lies by its owner's fence; you can take it and ride it (stealing it in front of anybody costs a fine). Origin on the ground under the frame, +Z forward. Bones: Frame, Wheel_Rear, Wheel_Front. Clip: Ride (5 m/s)."
+models/vehicles/bicycle_vasile.glb,vehicles,bicycle_vasile,940,195,0.60 x 1.02 x 1.68,Ride,"A bicycle: Vasile's (rusty, blue). In the game it lies by its owner's fence; you can take it and ride it (stealing it in front of anybody costs a fine). Origin on the ground under the frame, +Z forward. Bones: Frame, Wheel_Rear, Wheel_Front. Clip: Ride (5 m/s)."
+models/vehicles/bicycle_veta.glb,vehicles,bicycle_veta,904,175,0.60 x 1.02 x 1.68,Ride,"A bicycle: Baba Veta's (green). In the game it lies by its owner's fence; you can take it and ride it (stealing it in front of anybody costs a fine). Origin on the ground under the frame, +Z forward. Bones: Frame, Wheel_Rear, Wheel_Front. Clip: Ride (5 m/s)."
+models/vehicles/bicycle_viorica.glb,vehicles,bicycle_viorica,928,190,0.60 x 1.04 x 1.68,Ride,"A bicycle: Asistenta Viorica's (white, with a basket), by the dispensary of Borcanu de Sus. In the game it lies by its owner's fence; you can take it and ride it (stealing it in front of anybody costs a fine). Origin on the ground under the frame, +Z forward. Bones: Frame, Wheel_Rear, Wheel_Front. Clip: Ride (5 m/s)."
+models/vehicles/rodac_trac.glb,vehicles,rodac_trac,7492,1581,3.16 x 3.75 x 17.59,Drive DoorsOpen BendLeft BendRight,"The Rodac Trac: articulated DAC 117 UD of 1987 on methane (four cylinders on the roof), the only bus between Borcanu de Jos and Borcanu de Sus. Origin under the front axle, +Z forward; the rear half hangs from the Joint bone 7.35 m behind it. Bones: Front, Joint, Bellows, six wheels, six door leaves. Clips: Drive (6 m/s), DoorsOpen, BendLeft, BendRight (0.5 rad at the joint)."
+models/vehicles/taxi_caxi.glb,vehicles,taxi_caxi,2730,571,1.89 x 1.86 x 4.55,Drive,"Taxi Caxi: the yellow Dacia 1310 of Părintele Haralambie Hornescu, with the checkered band, the roof sign, the icon and the little fir tree. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (8 m/s)."
+models/vehicles/patrol_car_politia.glb,vehicles,patrol_car_politia,1920,404,1.89 x 1.85 x 4.55,Drive,"Dacia 1310 · Poliția. The patrol car of the county Poliția (22-22-22): the same Dacia 1310 as Taxi Caxi, white with a blue stripe and a light bar. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (10 m/s)."
+models/vehicles/ambulance_salvarea.glb,vehicles,ambulance_salvarea,2418,503,2.19 x 2.22 x 4.83,Drive,"ARO 243 · Salvarea. The Salvarea (33-33-33): an ARO 243 van, white with a red stripe and the blue star of life, frosted rear windows. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (10 m/s)."
+models/vehicles/fire_truck_pompierii.glb,vehicles,fire_truck_pompierii,2718,556,2.19 x 2.22 x 5.21,Drive,"ARO 243 · Pompierii. The Pompierii (44-44-44): the red ARO 243 with a ladder on the roof, shutters on the sides and the hose reel at the back. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (10 m/s)."
+models/vehicles/van_jandarmeria.glb,vehicles,van_jandarmeria,2394,499,2.19 x 2.22 x 4.83,Drive,"ARO 243 · Jandarmeria. The Jandarmeria (55-55-55): the dark blue ARO 243 with grilles over the windows. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (10 m/s)."
+models/vehicles/ambulance_black_night.glb,vehicles,ambulance_black_night,1912,379,2.19 x 2.22 x 4.82,Drive,"ARO 243 · the black ambulance. The black ambulance: the same ARO 243, pitch black from the wheels to the roof — no stripe, no name, no number, no plates, and nothing on the roof that flashes. It comes only at night, when nobody has called it, with two ambulanțieri in pink. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (10 m/s)."
+models/vehicles/car_dacia_turbo.glb,vehicles,car_dacia_turbo,2420,495,1.89 x 1.61 x 4.58,Drive,"Dacia 1310 «Turbo». The black Dacia 1310 of Iancuț «Turbo», who drives at night: a turbo off a tractor, a gold spoiler, low tyres on gold rims, the underglow, «TURBO» on the doors and «B 777 BO$$» on the plates. Origin on the ground half-way between the axles, +Z forward, the driver on the left (+X). Bones: Body, four wheels. Clip: Drive (10 m/s)."
+models/furniture/bed.glb,furniture,bed,72,21,1.20 x 1.04 x 2.10,,
+models/furniture/wardrobe.glb,furniture,wardrobe,72,24,1.20 x 2.40 x 0.64,,
+models/furniture/sideboard_bufet.glb,furniture,sideboard_bufet,364,58,1.64 x 2.04 x 0.60,,
+models/furniture/chair.glb,furniture,chair,72,20,0.42 x 0.94 x 0.42,,
+models/furniture/kitchen_table.glb,furniture,kitchen_table,372,60,2.32 x 0.94 x 1.92,,
+models/furniture/tiled_stove_teracota.glb,furniture,tiled_stove_teracota,60,18,1.10 x 2.12 x 0.80,,
+models/furniture/gas_cooker_aragaz.glb,furniture,gas_cooker_aragaz,296,42,1.01 x 1.04 x 0.62,,
+models/furniture/fridge.glb,furniture,fridge,96,14,0.62 x 1.50 x 0.66,,
+models/furniture/crt_tv.glb,furniture,crt_tv,116,30,0.80 x 1.52 x 0.51,,
+models/furniture/wall_carpet.glb,furniture,wall_carpet,12,4,2.20 x 1.50 x 0.02,,
+models/furniture/rug.glb,furniture,rug,12,4,2.00 x 0.01 x 1.40,,
+models/furniture/icon_corner.glb,furniture,icon_corner,82,18,0.72 x 0.72 x 0.13,,
+models/furniture/wall_clock.glb,furniture,wall_clock,84,18,0.30 x 0.70 x 0.13,,
+models/furniture/photo_frame.glb,furniture,photo_frame,24,11,0.32 x 0.42 x 0.02,,
+models/furniture/wall_calendar.glb,furniture,wall_calendar,24,4,0.30 x 0.42 x 0.01,,
+models/furniture/shelf.glb,furniture,shelf,72,17,1.64 x 1.80 x 0.35,,
+models/furniture/jar_shelf.glb,furniture,jar_shelf,3144,381,1.64 x 1.97 x 0.35,,
+models/furniture/counter.glb,furniture,counter,24,10,3.06 x 1.05 x 0.70,,
+models/furniture/desk.glb,furniture,desk,36,12,1.50 x 0.78 x 0.75,,
+models/furniture/filing_cabinet.glb,furniture,filing_cabinet,60,9,0.50 x 1.30 x 0.62,,
+models/furniture/bookshelf.glb,furniture,bookshelf,1032,133,1.24 x 2.00 x 0.35,,
+models/furniture/sofa.glb,furniture,sofa,60,11,2.05 x 0.96 x 0.95,,
+models/furniture/sink.glb,furniture,sink,44,8,0.80 x 1.10 x 0.50,,
+models/furniture/ceiling_bulb.glb,furniture,ceiling_bulb,32,6,0.10 x 0.60 x 0.10,,
+models/furniture/candle_stand.glb,furniture,candle_stand,436,61,0.86 x 1.32 x 0.90,,
+models/furniture/iconostasis.glb,furniture,iconostasis,162,32,7.10 x 4.40 x 0.32,,
+models/furniture/chandelier.glb,furniture,chandelier,268,38,1.06 x 1.08 x 1.06,,
+models/furniture/tuica_still.glb,furniture,tuica_still,152,29,2.62 x 2.20 x 1.32,,
+models/furniture/church_stall_stasidie.glb,furniture,church_stall_stasidie,96,19,0.98 x 1.69 x 0.54,,
+models/furniture/coat_pegs.glb,furniture,coat_pegs,60,18,1.07 x 0.88 x 0.14,,
+models/furniture/plate_on_table.glb,furniture,plate_on_table,40,6,0.21 x 0.02 x 0.22,,
+models/nature/tree_pine.glb,nature,tree_pine,80,29,4.48 x 9.10 x 4.37,,Tree atlas texture; vertex colours tint each part
+models/nature/tree_spruce.glb,nature,tree_spruce,96,31,3.29 x 9.30 x 3.80,,Tree atlas texture; vertex colours tint each part
+models/nature/tree_oak.glb,nature,tree_oak,184,41,5.98 x 7.76 x 5.12,,Tree atlas texture; vertex colours tint each part
+models/nature/tree_birch.glb,nature,tree_birch,84,29,2.86 x 8.13 x 2.53,,Tree atlas texture; vertex colours tint each part
+models/nature/tree_plum.glb,nature,tree_plum,340,59,3.43 x 3.71 x 3.12,,Tree atlas texture; vertex colours tint each part
+models/nature/tree_apple.glb,nature,tree_apple,280,52,3.30 x 4.31 x 3.43,,Tree atlas texture; vertex colours tint each part
+models/nature/tree_walnut.glb,nature,tree_walnut,148,37,8.00 x 7.47 x 8.29,,Tree atlas texture; vertex colours tint each part
+models/nature/tree_poplar.glb,nature,tree_poplar,104,32,2.70 x 13.09 x 2.72,,Tree atlas texture; vertex colours tint each part
+models/nature/tree_willow.glb,nature,tree_willow,122,34,6.26 x 6.18 x 6.79,,Tree atlas texture; vertex colours tint each part
+models/nature/bush.glb,nature,bush,60,27,2.34 x 1.44 x 1.73,,Tree atlas texture; vertex colours tint each part
+models/nature/tree_dead.glb,nature,tree_dead,52,26,2.77 x 5.00 x 0.67,,Tree atlas texture; vertex colours tint each part
+models/nature/corn_plant.glb,nature,corn_plant,24,22,0.19 x 2.10 x 0.18,,Tree atlas texture; vertex colours tint each part
+models/nature/grass_tuft.glb,nature,grass_tuft,8,4,0.60 x 0.60 x 0.60,,Crossed alpha-tested cards
+models/nature/flower_tuft.glb,nature,flower_tuft,8,6,0.60 x 0.60 x 0.60,,Crossed alpha-tested cards
+models/nature/sunflower.glb,nature,sunflower,36,26,0.49 x 2.34 x 0.75,,Stalk plus a flower-head card
+models/items/zacusca.glb,items,zacusca,120,16,0.15 x 0.20 x 0.15,,Jar of Zacuscă / Borcanul
+models/items/zacuscaFloarea.glb,items,zacuscaFloarea,120,16,0.15 x 0.20 x 0.15,,BORCAN DE ZACUSCĂ AL MĂTUȘII FLOAREA / Borcanul Mătușii Floarea
+models/items/zacusca1997.glb,items,zacusca1997,120,16,0.15 x 0.20 x 0.15,,Jar of 1997 Zacuscă / Borcanul din 1997
+models/items/zacuscaBeans.glb,items,zacuscaBeans,220,28,0.15 x 0.20 x 0.15,,Jar of Bean Zacuscă / Borcanul cu Fasole
+models/items/zacuscaCiuperci.glb,items,zacuscaCiuperci,120,16,0.15 x 0.20 x 0.15,,Jar of Mushroom Zacuscă / Borcanul cu Ciuperci
+models/items/jarLenuta.glb,items,jarLenuta,168,22,0.17 x 0.19 x 0.17,,Tanti Lenuța's Jar / Borcanul Lenuței
+models/items/jarFlorica.glb,items,jarFlorica,120,16,0.15 x 0.20 x 0.15,,Florica's Jar (No Mushrooms) / Borcanul Floricăi
+models/items/zacuscaSmoked.glb,items,zacuscaSmoked,120,16,0.15 x 0.20 x 0.15,,Jar of Smoked-Pepper Zacuscă / Borcanul Afumat
+models/items/zacuscaMonastery.glb,items,zacuscaMonastery,156,21,0.15 x 0.20 x 0.15,,Holy Zacuscă of the Order / Zacusca Sfântă
+models/items/zacuscaGreat.glb,items,zacuscaGreat,156,21,0.20 x 0.26 x 0.20,,Zacuscă of the Great Boiling / Zacusca Marii Fierberi
+models/items/jarEmpty.glb,items,jarEmpty,108,15,0.15 x 0.20 x 0.15,,Empty Jar / Borcanul Gol
+models/items/jarPickles.glb,items,jarPickles,188,24,0.19 x 0.27 x 0.18,,Jar of Pickles / Borcanul cu Murături
+models/items/jarSuspicious.glb,items,jarSuspicious,120,16,0.15 x 0.20 x 0.15,,Suspicious Jar / Borcanul Suspect
+models/items/jarJam.glb,items,jarJam,120,16,0.15 x 0.20 x 0.15,,Jar of Plum Jam (Magiun) / Borcanul cu Magiun
+models/items/jarHoney.glb,items,jarHoney,120,16,0.15 x 0.20 x 0.15,,Jar of Honey / Borcanul cu Miere
+models/items/zacusca1989.glb,items,zacusca1989,156,21,0.15 x 0.20 x 0.15,,Jar of the Strategic Reserve (1989) / Borcanul Strategic
+models/items/zacuscaUsturoi.glb,items,zacuscaUsturoi,246,31,0.15 x 0.28 x 0.15,,Jar of Garlic Zacuscă / Borcanul cu Usturoi
+models/items/bread.glb,items,bread,160,20,0.37 x 0.17 x 0.22,,Loaf of Bread / Pâinea
+models/items/mamaliga.glb,items,mamaliga,52,14,0.30 x 0.14 x 0.22,,Mămăligă / Mămăliga
+models/items/saorma.glb,items,saorma,168,22,0.10 x 0.27 x 0.10,,Shawarma with Mici and Zacuscă / Șaorma cu Mici și Zacuscă
+models/items/mici.glb,items,mici,236,29,0.22 x 0.05 x 0.22,,Plate of Mici / Micii
+models/items/sarmale.glb,items,sarmale,144,18,0.34 x 0.21 x 0.29,,Pot of Sarmale / Sarmalele
+models/items/racituri.glb,items,racituri,228,28,0.18 x 0.07 x 0.18,,Bowl of Răcituri / Castronul cu Răcituri
+models/items/racituriMare.glb,items,racituriMare,240,30,0.26 x 0.14 x 0.26,,Great Bowl of Răcituri / Castronul Mare cu Răcituri
+models/items/casetaNuya.glb,items,casetaNuya,96,12,0.10 x 0.02 x 0.06,,"Cassette: ""Nicăieri în Rigmani"" / Caseta lui Nuya"
+models/items/ciorba.glb,items,ciorba,100,13,0.17 x 0.11 x 0.18,,Bowl of Ciorbă / Ciorba
+models/items/cozonac.glb,items,cozonac,24,4,0.24 x 0.10 x 0.11,,Cozonac / Cozonacul
+models/items/telemea.glb,items,telemea,12,3,0.12 x 0.06 x 0.09,,Telemea / Telemeaua
+models/items/slanina.glb,items,slanina,36,5,0.14 x 0.06 x 0.08,,Slănină / Slănina
+models/items/covrigi.glb,items,covrigi,100,13,0.13 x 0.03 x 0.13,,Covrigi / Covrigii
+models/items/seminte.glb,items,seminte,24,4,0.07 x 0.11 x 0.03,,Bag of Sunflower Seeds / Semințele
+models/items/sausage.glb,items,sausage,80,11,0.19 x 0.03 x 0.15,,Sausage (Cârnat) / Cârnatul
+models/items/egg.glb,items,egg,80,11,0.05 x 0.07 x 0.05,,Chicken Egg / Oul
+models/items/apple.glb,items,apple,92,12,0.08 x 0.09 x 0.08,,Apple / Mărul
+models/items/plum.glb,items,plum,80,11,0.04 x 0.05 x 0.04,,Plum / Pruna
+models/items/tuica.glb,items,tuica,170,22,0.10 x 0.29 x 0.10,,Bottle of Țuică / Țuica
+models/items/palinca.glb,items,palinca,126,17,0.08 x 0.30 x 0.08,,Bottle of Pălincă / Pălinca
+models/items/beer.glb,items,beer,92,13,0.07 x 0.26 x 0.07,,Bottle of Beer / Berea
+models/items/wine.glb,items,wine,170,22,0.10 x 0.29 x 0.10,,Homemade Wine / Vinul
+models/items/mushroom.glb,items,mushroom,44,6,0.06 x 0.07 x 0.06,,Forest Mushroom / Ciuperca
+models/items/mushroomRed.glb,items,mushroomRed,124,16,0.06 x 0.07 x 0.06,,Red Spotted Mushroom / Ciuperca Roșie
+models/items/onion.glb,items,onion,92,12,0.09 x 0.12 x 0.09,,Onion / Ceapa
+models/items/onionCeremonial.glb,items,onionCeremonial,92,12,0.09 x 0.12 x 0.09,,Ceremonial Onion / Ceapa Ceremonială
+models/items/pepperRed.glb,items,pepperRed,100,13,0.10 x 0.14 x 0.10,,Red Pepper / Ardeiul Roșu
+models/items/pepperYellow.glb,items,pepperYellow,100,13,0.10 x 0.14 x 0.10,,Yellow Pepper / Ardeiul Galben
+models/items/pepperSuspicious.glb,items,pepperSuspicious,100,13,0.10 x 0.14 x 0.10,,Suspicious Pepper / Ardeiul Suspect
+models/items/pepperHot.glb,items,pepperHot,12,3,0.02 x 0.02 x 0.11,,Hot Pepper / Ardeiul Iute
+models/items/eggplant.glb,items,eggplant,92,12,0.09 x 0.10 x 0.20,,Eggplant (Vânătă) / Vânăta
+models/items/eggplantPerfect.glb,items,eggplantPerfect,112,16,0.09 x 0.10 x 0.20,,The Perfect Eggplant / Vânăta Perfectă
+models/items/tomato.glb,items,tomato,90,12,0.08 x 0.08 x 0.08,,Tomato / Roșia
+models/items/cabbage.glb,items,cabbage,80,18,0.22 x 0.22 x 0.22,,Cabbage / Varza
+models/items/potato.glb,items,potato,20,4,0.09 x 0.06 x 0.07,,Potato / Cartoful
+models/items/garlic.glb,items,garlic,90,12,0.05 x 0.07 x 0.05,,Garlic / Usturoiul
+models/items/oil.glb,items,oil,170,22,0.10 x 0.29 x 0.10,,Bottle of Sunflower Oil / Uleiul
+models/items/beans.glb,items,beans,12,5,0.10 x 0.14 x 0.06,,Beans / Fasolea
+models/items/salt.glb,items,salt,24,4,0.10 x 0.15 x 0.05,,Bag of Salt / Sarea
+models/items/woodenSpoon.glb,items,woodenSpoon,32,11,0.07 x 0.02 x 0.36,,Grandmother's Wooden Spoon / Lingura de Lemn
+models/items/giantSpoon.glb,items,giantSpoon,32,11,0.27 x 0.10 x 1.46,,Enormous Spoon / Lingura Uriașă
+models/items/pan.glb,items,pan,60,8,0.26 x 0.04 x 0.46,,Frying Pan / Tigaia
+models/items/knife.glb,items,knife,24,11,0.03 x 0.02 x 0.24,,Kitchen Knife / Cuțitul
+models/items/club.glb,items,club,24,10,0.08 x 0.09 x 0.70,,Wooden Club / Bâta
+models/items/axe.glb,items,axe,24,11,0.03 x 0.16 x 0.70,,Axe / Toporul
+models/items/pitchfork.glb,items,pitchfork,60,15,0.18 x 0.03 x 1.64,,Pitchfork / Furca
+models/items/shovel.glb,items,shovel,24,11,0.20 x 0.03 x 1.34,,Shovel / Lopata
+models/items/scythe.glb,items,scythe,24,11,0.60 x 0.03 x 1.58,,Scythe / Coasa
+models/items/wrench.glb,items,wrench,24,4,0.06 x 0.02 x 0.25,,Wrench / Cheia Franceză
+models/items/batFasole.glb,items,batFasole,64,15,0.84 x 0.08 x 0.08,,Bat of the Bean / Bâta Fasolistă
+models/items/batCiuperci.glb,items,batCiuperci,64,15,0.84 x 0.08 x 0.08,,Bat of the Mushroom / Bâta Ciupercărească
+models/items/rustySword.glb,items,rustySword,56,9,0.20 x 0.05 x 0.94,,Rusty Sword / Sabia Ruginită
+models/items/swordPepper.glb,items,swordPepper,76,12,0.20 x 0.05 x 0.94,,Sword of the Ancestral Pepper / Spada Ardeiului Străbun
+models/items/borcanBalistic.glb,items,borcanBalistic,476,60,0.20 x 0.47 x 0.20,,Ballistic Jar (Model 1987) / Borcanul Balistic
+models/items/teavaPlumb.glb,items,teavaPlumb,128,17,0.05 x 0.14 x 0.83,,Lead Duct (by Mărsia) / Țeava de Plumb
+models/items/baionetaKuK.glb,items,baionetaKuK,168,28,0.07 x 0.04 x 0.45,,Ersatz K.u.K. Bayonet / Baioneta K.u.K. (Ersatz)
+models/items/capFlat.glb,items,capFlat,52,7,0.21 x 0.05 x 0.28,,Flat Cap / Șapca
+models/items/crownPumpkin.glb,items,crownPumpkin,160,21,0.25 x 0.14 x 0.25,,Crown of the Pumpkin King / Coroana Regelui Dovleac
+models/items/caciula.glb,items,caciula,36,7,0.22 x 0.22 x 0.21,,Lambskin Căciulă / Căciula
+models/items/weldingMask.glb,items,weldingMask,24,4,0.24 x 0.28 x 0.13,,Communist-Era Welding Mask / Masca de Sudură
+models/items/batic.glb,items,batic,6,3,0.26 x 0.04 x 0.14,,Headscarf (Batic) / Baticul
+models/items/tracksuit.glb,items,tracksuit,36,7,0.63 x 0.06 x 0.31,,Tracksuit with Three Stripes / Treningul
+models/items/cojoc.glb,items,cojoc,48,7,0.63 x 0.06 x 0.32,,Sheepskin Coat (Cojoc) / Cojocul
+models/items/workJacket.glb,items,workJacket,36,5,0.63 x 0.06 x 0.31,,Work Jacket / Haina de Lucru
+models/items/vestaPescar.glb,items,vestaPescar,36,5,0.63 x 0.06 x 0.31,,Fisherman Vest / Vesta de Pescar
+models/items/rubberBoots.glb,items,rubberBoots,48,7,0.23 x 0.30 x 0.26,,Rubber Boots (Cizme) / Cizmele de Cauciuc
+models/items/slippers.glb,items,slippers,24,4,0.23 x 0.04 x 0.26,,House Slippers (Papuci) / Papucii
+models/items/opinci.glb,items,opinci,48,7,0.24 x 0.08 x 0.26,,Opinci / Opincile
+models/items/spoon.glb,items,spoon,32,5,0.03 x 0.01 x 0.16,,Spoon / Lingura
+models/items/fork.glb,items,fork,48,7,0.02 x 0.00 x 0.17,,Fork / Furculița
+models/items/plate.glb,items,plate,96,13,0.22 x 0.02 x 0.22,,Ceramic Plate / Farfuria
+models/items/potEnamel.glb,items,potEnamel,144,18,0.34 x 0.21 x 0.29,,Enamel Pot / Oala Emailată
+models/items/shoe.glb,items,shoe,24,4,0.09 x 0.14 x 0.26,,Single Shoe / Pantoful
+models/items/broom.glb,items,broom,24,17,0.21 x 0.17 x 1.53,,Broom (Mătură) / Mătura
+models/items/bucket.glb,items,bucket,88,12,0.29 x 0.40 x 0.28,,Bucket / Găleata
+models/items/radio.glb,items,radio,100,21,0.38 x 0.24 x 0.18,,Old Radio / Radioul
+models/items/candle.glb,items,candle,44,8,0.01 x 0.25 x 0.02,,Devotional Candle / Lumânarea
+models/items/newspaper.glb,items,newspaper,12,3,0.30 x 0.01 x 0.22,,Newspaper / Ziarul
+models/items/bottleEmpty.glb,items,bottleEmpty,170,22,0.10 x 0.29 x 0.10,,Empty Plastic Bottle / Sticla Goală
+models/items/bag.glb,items,bag,12,4,0.19 x 0.06 x 0.17,,Plastic Bag / Punga
+models/items/bagOfBags.glb,items,bagOfBags,24,5,0.25 x 0.26 x 0.17,,Bag Containing Other Bags / Punga cu Pungi
+models/items/copperWire.glb,items,copperWire,288,35,0.19 x 0.05 x 0.19,,Copper Wire / Sârma de Cupru
+models/items/electricalTape.glb,items,electricalTape,80,11,0.08 x 0.02 x 0.08,,Costel's Electrical Tape / Banda Izolatoare
+models/items/cigarette.glb,items,cigarette,40,6,0.01 x 0.01 x 0.08,,One Cigarette / Țigara
+models/items/cigarettes.glb,items,cigarettes,24,4,0.06 x 0.09 x 0.02,,Pack of Cigarettes / Pachetul de Țigări
+models/items/daciaKey.glb,items,daciaKey,44,7,0.03 x 0.01 x 0.07,,Mysterious Dacia Key / Cheia de Dacia
+models/items/daciaKey2.glb,items,daciaKey2,44,7,0.03 x 0.01 x 0.07,,Another Mysterious Dacia Key / Altă Cheie de Dacia
+models/items/archiveKey.glb,items,archiveKey,72,11,0.08 x 0.01 x 0.15,,Key to the Archive / Cheia Arhivei
+models/items/vaultKey.glb,items,vaultKey,72,11,0.08 x 0.01 x 0.15,,Key to the Strategic Reserve / Cheia Depozitului
+models/items/formVault.glb,items,formVault,12,3,0.19 x 0.00 x 0.23,,Request Form No. 89/C / Cererea 89/C
+models/items/formVaultSigned.glb,items,formVaultSigned,12,3,0.19 x 0.00 x 0.23,,Request Form No. 89/C (Signed) / Cererea 89/C Semnată
+models/items/statie.glb,items,statie,68,9,0.06 x 0.28 x 0.04,,Stație (Police Walkie-Talkie) / Stația
+models/items/wheelDacia.glb,items,wheelDacia,120,16,0.55 x 0.56 x 0.19,,Dacia Wheel / Roata de Dacia
+models/items/toolboxCostel.glb,items,toolboxCostel,60,9,0.42 x 0.26 x 0.20,,Costel's Toolbox / Trusa lui Costel
+models/items/ceaunFonta.glb,items,ceaunFonta,300,36,0.38 x 0.40 x 0.34,,Cast-Iron Ceaun / Ceaunul de Fontă
+models/items/ceaunCupru.glb,items,ceaunCupru,300,36,0.38 x 0.40 x 0.34,,Copper Ceaun / Ceaunul de Aramă
+models/items/ceaunInox.glb,items,ceaunInox,300,36,0.38 x 0.40 x 0.34,,Stainless-Steel Ceaun / Ceaunul de Inox
+models/items/ceaunArgint.glb,items,ceaunArgint,300,36,0.38 x 0.40 x 0.34,,Silver Ceaun / Ceaunul de Argint
+models/items/ceaunAur.glb,items,ceaunAur,300,36,0.38 x 0.40 x 0.34,,Golden Ceaun / Ceaunul de Aur
+models/items/abonamentRodac.glb,items,abonamentRodac,12,3,0.19 x 0.00 x 0.23,,Rodac Trac Season Ticket / Abonamentul Rodac Trac
+models/items/diploma.glb,items,diploma,64,9,0.24 x 0.05 x 0.05,,Diploma «Premiul I» / Diploma
+models/items/chalk.glb,items,chalk,24,4,0.08 x 0.01 x 0.01,,Piece of Chalk / Creta
+models/items/stampSus.glb,items,stampSus,64,15,0.07 x 0.13 x 0.05,,Stamp of Borcanu de Sus / Ștampila de Sus
+models/items/lei1994.glb,items,lei1994,48,7,0.15 x 0.03 x 0.12,,"Banknote, 5,000 Lei (1994) / Bancnota din 1994"
+models/items/algocalmin.glb,items,algocalmin,24,4,0.06 x 0.09 x 0.02,,Algocalmin / Algocalminul
+models/items/ceaiMusetel.glb,items,ceaiMusetel,126,17,0.08 x 0.30 x 0.08,,Camomile Tea / Ceaiul de Mușețel
+models/items/stamp.glb,items,stamp,64,15,0.07 x 0.13 x 0.05,,Village Council Stamp / Ștampila
+models/items/request.glb,items,request,12,3,0.19 x 0.00 x 0.23,,Request Form No. 27/B / Cererea
+models/items/banditKey.glb,items,banditKey,44,7,0.03 x 0.01 x 0.07,,Bandit Chief's Key / Cheia Șefului
+models/items/form14b.glb,items,form14b,12,3,0.19 x 0.00 x 0.23,,Form 14b / Formularul 14b
+models/items/form14bDone.glb,items,form14bDone,12,3,0.19 x 0.00 x 0.23,,Form 14b (Stamped and Signed) / Formularul 14b
+models/items/jarGeta.glb,items,jarGeta,156,21,0.15 x 0.20 x 0.15,,Tanti Geta's Jar / Borcanul Tantei Geta
+models/items/requestStamped.glb,items,requestStamped,12,3,0.19 x 0.00 x 0.23,,Stamped Request Form No. 27/B / Cererea Ștampilată
+models/items/recipe.glb,items,recipe,64,9,0.24 x 0.05 x 0.05,,The Original Recipe / Rețeta Originală
+models/items/fakeRecipe.glb,items,fakeRecipe,64,9,0.24 x 0.05 x 0.05,,The Original Recipe (Probably) / Rețeta (Probabil)
+models/items/figurine.glb,items,figurine,72,10,0.07 x 0.14 x 0.07,,Porcelain Figurine / Bibeloul
+models/items/doily.glb,items,doily,48,7,0.24 x 0.00 x 0.24,,Lace Doily (Milieu) / Mileul
+models/items/calendar.glb,items,calendar,24,4,0.22 x 0.00 x 0.30,,Calendar (1997) / Calendarul
+models/items/phone.glb,items,phone,40,6,0.05 x 0.06 x 0.13,,Brick Phone / Telefonul
+models/items/icon.glb,items,icon,14,11,0.18 x 0.02 x 0.24,,Small Icon / Iconița
+models/items/wallet.glb,items,wallet,12,3,0.10 x 0.02 x 0.08,,Wallet / Portofelul
+models/items/moneyPile.glb,items,moneyPile,48,7,0.15 x 0.03 x 0.12,,Pile of Lei Vechi / Banii
+models/items/cosmicReceipt.glb,items,cosmicReceipt,12,3,0.08 x 0.00 x 0.24,,Receipt of Prophecy / Bonul Profeției
+models/items/skull.glb,items,skull,6,2,0.21 x 0.02 x 0.11,,Bandit Bandana / Basmaua
+models/items/wolfPelt.glb,items,wolfPelt,12,5,0.60 x 0.03 x 0.90,,Wolf Pelt / Blana de Lup
+models/items/gooseFeather.glb,items,gooseFeather,12,3,0.09 x 0.00 x 0.17,,Goose Feather / Pana de Gâscă
+models/items/mutantSeed.glb,items,mutantSeed,20,4,0.03 x 0.03 x 0.03,,Mutant Vegetable Seed / Sămânța Mutantă
+models/items/boneNote.glb,items,boneNote,12,3,0.19 x 0.00 x 0.23,,Crumpled Note / Biletul
+models/items/pafnutieNote.glb,items,pafnutieNote,12,3,0.19 x 0.00 x 0.23,,Brother Paftenie's Note / Biletul lui Paftenie
+models/items/propertyRecords.glb,items,propertyRecords,24,6,0.25 x 0.06 x 0.33,,"Agricultural Register, 1948 / Registrul Agricol"
+models/items/pelt.glb,items,pelt,12,5,0.60 x 0.03 x 0.90,,Sheepskin / Blana de Oaie
+models/items/horseshoe.glb,items,horseshoe,48,7,0.14 x 0.02 x 0.13,,Horseshoe / Potcoava
+models/items/lighter.glb,items,lighter,12,3,0.03 x 0.07 x 0.01,,Lighter / Bricheta
+models/items/pottery.glb,items,pottery,24,4,0.11 x 0.01 x 0.10,,Old Pottery Shard / Ciobul
+models/items/goldCoin.glb,items,goldCoin,40,6,0.03 x 0.00 x 0.03,,Ancient Coin / Moneda Veche
+models/items/bonRoz.glb,items,bonRoz,12,3,0.08 x 0.00 x 0.24,,Pink Receipt of the Clinica Roz / Bonul Roz
+models/items/listaElectorala.glb,items,listaElectorala,24,6,0.25 x 0.06 x 0.33,,"Electoral Roll, Section 1 / Lista Electorală"
+models/items/cioara.glb,items,cioara,110,14,0.13 x 0.21 x 0.37,,Aurica the Crow / Cioara Aurica
+models/items/lingurita.glb,items,lingurita,32,5,0.03 x 0.01 x 0.16,,Alpaca Teaspoon / Lingurița de Alpaca
+models/items/capacBere.glb,items,capacBere,96,14,0.03 x 0.01 x 0.03,,Beer Bottle Cap / Capacul de Bere
+models/items/inelAlama.glb,items,inelAlama,116,16,0.03 x 0.03 x 0.01,,Brass Ring / Inelul de Alamă
+models/items/ceasBuzunar.glb,items,ceasBuzunar,208,27,0.05 x 0.07 x 0.01,,Pocket Watch «Pobeda» / Ceasul de Buzunar
+models/items/medalie.glb,items,medalie,72,12,0.03 x 0.08 x 0.01,,"Medal «Fruntaș în Muncă», 1983 / Medalia"
+models/items/insignaPLM.glb,items,insignaPLM,80,12,0.02 x 0.02 x 0.00,,PLM Party Badge / Insigna PLM
+models/items/insignaPNM.glb,items,insignaPNM,80,12,0.02 x 0.02 x 0.00,,PNM Party Badge / Insigna PNM
+models/items/cheieVeche.glb,items,cheieVeche,72,11,0.08 x 0.01 x 0.15,,Old Key / Cheia Veche
+models/items/dinteAur.glb,items,dinteAur,28,5,0.01 x 0.02 x 0.01,,Gold Tooth / Dintele de Aur
+models/items/moneda1966.glb,items,moneda1966,40,6,0.03 x 0.00 x 0.03,,25 Bani Coin (1966) / Moneda de 25 de Bani
+models/items/cercelArgint.glb,items,cercelArgint,80,11,0.02 x 0.02 x 0.01,,Silver Earring / Cercelul de Argint
+models/items/degetar.glb,items,degetar,60,8,0.02 x 0.02 x 0.02,,Thimble / Degetarul
+models/items/becuriStradale.glb,items,becuriStradale,156,22,0.30 x 0.28 x 0.22,,Box of Street-Lamp Bulbs / Cutia cu Becuri
+models/items/sigurantaMare.glb,items,sigurantaMare,108,15,0.14 x 0.05 x 0.05,,Big Ceramic Fuse (63 A) / Siguranța Fuzibilă
+models/items/cheieIluminat.glb,items,cheieIluminat,44,7,0.03 x 0.01 x 0.07,,Key of the Lighting Box / Cheia Cutiei
+models/items/amplificatorAntena.glb,items,amplificatorAntena,204,26,0.20 x 0.06 x 0.14,,Amplifier Board of the Antena Mare / Placa Amplificatorului
+models/items/bookHistory.glb,items,bookHistory,24,6,0.16 x 0.04 x 0.22,,A Brief History of the Borcan / Cartea
+models/items/bookSmoked.glb,items,bookSmoked,24,6,0.16 x 0.04 x 0.22,,On the Correct Application of Smoked Peppers / Cartea
+models/items/bookCongress.glb,items,bookCongress,24,6,0.16 x 0.04 x 0.22,,Proceedings of the Third Congress of Vegetable Preservation / Cartea
+models/items/bookExcuses.glb,items,bookExcuses,24,6,0.16 x 0.04 x 0.22,,The Book of 1001 Excuses Why the Road Has Not Yet Been Repaired / Cartea
+models/items/bookEggplant.glb,items,bookEggplant,24,6,0.16 x 0.04 x 0.22,,The Transylvanian School of Eggplant / Cartea
+models/items/bookMinistry.glb,items,bookMinistry,24,6,0.16 x 0.04 x 0.22,,My Years in the Ministry of Jars / Cartea
+models/items/bookHeresy.glb,items,bookHeresy,24,6,0.16 x 0.04 x 0.22,,The Bean Heresy: A Refutation / Cartea
+models/items/bookFence.glb,items,bookFence,24,6,0.16 x 0.04 x 0.22,,"Fence Law, Volume IV / Cartea"
+models/items/bookOnion.glb,items,bookOnion,24,6,0.16 x 0.04 x 0.22,,On the Metaphysics of the Onion / Cartea
+models/items/bookTractor.glb,items,bookTractor,24,6,0.16 x 0.04 x 0.22,,Manual of the U-650 Tractor / Manualul
+models/items/bookWire.glb,items,bookWire,24,6,0.16 x 0.04 x 0.22,,The Complete Works of Wire / Cartea
+models/items/bookWolf.glb,items,bookWolf,24,6,0.16 x 0.04 x 0.22,,The Wolf and the Jar / Cartea
+models/items/bookRecipeBefore.glb,items,bookRecipeBefore,24,6,0.16 x 0.04 x 0.22,,The Recipe Before Recipes / Cartea
+models/items/bookSusMinutes.glb,items,bookSusMinutes,24,6,0.25 x 0.06 x 0.33,,Council Register of Borcanu de Sus / Registrul de Ședințe
+models/items/bookPoliceLog.glb,items,bookPoliceLog,24,6,0.25 x 0.06 x 0.33,,Police Register of Borcanu de Jos / Registrul de Evenimente
+models/items/bookSchool.glb,items,bookSchool,24,6,0.25 x 0.06 x 0.33,,"Class Register, Year III / Catalogul"
+models/items/pliantRosii.glb,items,pliantRosii,12,3,0.19 x 0.00 x 0.23,,Leaflet: Zacuscă Without Tomatoes / Pliantul Ligii Anti-Roșie
+models/items/bookFasole.glb,items,bookFasole,24,6,0.16 x 0.04 x 0.22,,The Manifesto of the Bean / Manifestul Fasolei
+models/items/bookCiuperci.glb,items,bookCiuperci,24,6,0.16 x 0.04 x 0.22,,The Book of the Mushroom / Cartea Ciupercii
+models/items/bookRoadFile.glb,items,bookRoadFile,24,6,0.25 x 0.06 x 0.33,,File: The Makeshift Road (1998) / Dosarul Drumului Provizoriu
+models/items/bookMinutes.glb,items,bookMinutes,24,6,0.25 x 0.06 x 0.33,,"Village Council Minutes, Meeting 417 / Procesul-Verbal"
+models/items/bookGrandma.glb,items,bookGrandma,24,4,0.15 x 0.01 x 0.20,,Grandma's Recipe Notebook / Caietul
+models/items/bookForester.glb,items,bookForester,24,6,0.25 x 0.06 x 0.33,,Forestry Regulations (Annex 14b) / Regulamentul
+models/items/bookTavern.glb,items,bookTavern,12,3,0.19 x 0.00 x 0.23,,House Rules of the Golden Jar Inn / Regulamentul
+models/items/bookReserve.glb,items,bookReserve,24,6,0.25 x 0.06 x 0.33,,"Register of the Strategic Reserve, 1989 / Registrul Depozitului"
+models/items/bookEmptyJar.glb,items,bookEmptyJar,24,6,0.16 x 0.04 x 0.22,,Treatise on the Empty Jar / Tratatul
+models/items/zacuscaCasa.glb,items,zacuscaCasa,216,28,0.17 x 0.19 x 0.17,,Jar of Your Own Zacuscă / Borcanul Tău
+models/items/zacuscaCasaFasole.glb,items,zacuscaCasaFasole,216,28,0.17 x 0.19 x 0.17,,Jar of Your Own Bean Zacuscă / Borcanul Tău cu Fasole
+models/items/zacuscaCasaCiuperci.glb,items,zacuscaCasaCiuperci,216,28,0.17 x 0.19 x 0.17,,Jar of Your Own Mushroom Zacuscă / Borcanul Tău cu Ciuperci
+models/items/zacuscaCasaUsturoi.glb,items,zacuscaCasaUsturoi,296,37,0.17 x 0.22 x 0.17,,Jar of Your Own Garlic Zacuscă / Borcanul Tău cu Usturoi
+models/items/zacuscaCasaIute.glb,items,zacuscaCasaIute,216,28,0.17 x 0.19 x 0.17,,Jar of Your Own Hot Zacuscă / Borcanul Tău Iute
+models/items/zacuscaCasaRosii.glb,items,zacuscaCasaRosii,216,28,0.17 x 0.19 x 0.17,,Jar of Your Own Tomato Zacuscă / Borcanul Tău cu Roșii
+models/items/zacuscaUnirii.glb,items,zacuscaUnirii,312,39,0.18 x 0.19 x 0.18,,Zacusca Unirii / Zacusca Unirii
+models/items/zacuscaReteta.glb,items,zacuscaReteta,276,36,0.17 x 0.19 x 0.17,,Zacuscă by the Original Recipe / Zacusca după Rețeta Originală
+models/items/zacuscaCasaSfanta.glb,items,zacuscaCasaSfanta,276,36,0.17 x 0.19 x 0.17,,Jar of Your Own Zacuscă (Blessed) / Borcanul Tău Binecuvântat
+models/items/bulion.glb,items,bulion,132,18,0.10 x 0.13 x 0.10,,Jar of Bulion Iuga / Bulionul Iuga
+models/items/ketchup.glb,items,ketchup,134,17,0.07 x 0.22 x 0.07,,Ketchup Șapca / Ketchupul Șapca
+models/items/sucRosii.glb,items,sucRosii,158,21,0.07 x 0.26 x 0.07,,Tomato Juice Iuga / Sucul de Roșii Iuga
+models/items/prajituraBulion.glb,items,prajituraBulion,60,8,0.12 x 0.06 x 0.12,,Prăjitură cu Bulion / Prăjitura cu Bulion
+models/items/vinRosii.glb,items,vinRosii,170,22,0.08 x 0.32 x 0.08,,Tomato Wine (Sacramental Grade) / Vinul de Roșii
+models/items/zacuscaPatlageni.glb,items,zacuscaPatlageni,156,21,0.15 x 0.20 x 0.15,,Zacusca Pătlăgenilor / Zacusca Pătlăgenilor
+models/items/gogonele.glb,items,gogonele,588,71,0.19 x 0.27 x 0.18,,Jar of Gogonele / Gogonelele Iuga
+models/items/supaRosii.glb,items,supaRosii,24,4,0.09 x 0.12 x 0.01,,Cream of Tomato Soup (Powder) / Supa-Cremă de Roșii
+models/items/hotdogKetchup.glb,items,hotdogKetchup,136,17,0.07 x 0.07 x 0.20,,"Hot Dog Șapca, with Ketchup / Hot Dog cu Ketchup"
+models/items/hotdogMustar.glb,items,hotdogMustar,136,17,0.07 x 0.07 x 0.20,,"Hot Dog Șapca, with Muștar cu Bulion / Hot Dog cu Muștar cu Bulion"
+models/items/mustarBulion.glb,items,mustarBulion,132,18,0.10 x 0.13 x 0.10,,Jar of Muștar cu Bulion / Muștarul cu Bulion
+models/items/sapcaHat.glb,items,sapcaHat,122,17,0.17 x 0.13 x 0.24,,Red Cap of the Șapca / Șapca Roșie
+models/items/cardSapca.glb,items,cardSapca,24,4,0.09 x 0.00 x 0.05,,Șapca Loyalty Card / Cardul de Fidelitate Șapca
+models/items/dosar1947.glb,items,dosar1947,48,7,0.25 x 0.04 x 0.32,,File: The Borcănescu Affair (1947) / Dosarul Borcănescu
+models/items/statut1931.glb,items,statut1931,64,9,0.24 x 0.05 x 0.05,,The Statute of the Great Boiling (1931) / Statutul Marii Fierberi
+models/items/statut1931Stamped.glb,items,statut1931Stamped,64,9,0.24 x 0.05 x 0.05,,"The Statute of 1931 (Stamped) / Statutul de la 1931, ștampilat"
+models/items/certNastere.glb,items,certNastere,52,7,0.25 x 0.00 x 0.32,,Birth Certificate: Ciprian Fănică (1976) / Certificatul de Naștere
+models/items/recunoastere.glb,items,recunoastere,52,7,0.25 x 0.00 x 0.32,,Declaration of Paternity (1976) / Declarația de Recunoaștere
+models/items/contract1952.glb,items,contract1952,52,7,0.25 x 0.00 x 0.32,,Contract of 1952: the Communal Cauldron / Contractul din 1952
+models/items/hrisov.glb,items,hrisov,64,9,0.24 x 0.05 x 0.05,,The Hrisov of 1612 / Hrisovul
+models/items/caietTudora.glb,items,caietTudora,24,4,0.15 x 0.01 x 0.20,,Mama Tudora's Recipe Notebook / Caietul Mamei Tudora
+models/items/registruParohial.glb,items,registruParohial,24,6,0.25 x 0.06 x 0.33,,Parish Register (Accounts) / Registrul Parohial
+models/items/registruSapca.glb,items,registruSapca,24,6,0.25 x 0.06 x 0.33,,Doamna Rodica's Black Ledger / Registrul Negru al Șepcii
+models/items/listaAdnotata.glb,items,listaAdnotata,24,6,0.25 x 0.06 x 0.33,,"Electoral Roll (Annotated) / Lista Electorală, Adnotată"
+models/items/carnetFeri.glb,items,carnetFeri,24,4,0.15 x 0.01 x 0.20,,Feri's Notebook / Carnetul lui Feri
+models/items/agendaTodor.glb,items,agendaTodor,24,4,0.15 x 0.01 x 0.20,,The Captain's Agenda / Agenda Căpitanului
+models/items/pliantSapca.glb,items,pliantSapca,12,3,0.19 x 0.00 x 0.23,,Leaflet: The Șapca / Pliantul Șepcii
+models/items/listaSustinatori.glb,items,listaSustinatori,36,13,0.23 x 0.02 x 0.32,,PNM List of Supporters / Lista de Susținători PNM
+models/items/legitimatiePNM.glb,items,legitimatiePNM,24,4,0.09 x 0.00 x 0.05,,PNM Membership Card / Legitimația PNM
+models/items/borcanCrima.glb,items,borcanCrima,132,18,0.10 x 0.13 x 0.10,,The Jar of Bulion (Evidence) / Borcanul de Bulion (Probă)
+models/items/cheieTunel.glb,items,cheieTunel,72,11,0.08 x 0.01 x 0.15,,The Old Key of the Tunnel / Cheia Veche a Tunelului
+models/items/inelRosu.glb,items,inelRosu,116,16,0.03 x 0.03 x 0.01,,The Red Ring of Mădălina Iuga / Inelul Roșu
+models/items/lantAur.glb,items,lantAur,452,54,0.14 x 0.03 x 0.13,,Gold Chain (Fake) / Lanțul de Aur (Fals)
+models/items/ceaunNeutru.glb,items,ceaunNeutru,300,36,0.38 x 0.40 x 0.34,,The Neutral Ceaun / Ceaunul Neutru
+models/items/prastie.glb,items,prastie,456,56,0.39 x 0.03 x 0.10,,Mărsia's Jar Sling / Praștia lui Mărsia
+models/items/ceaunulDeAur.glb,items,ceaunulDeAur,288,36,0.24 x 0.16 x 0.23,,The Golden Cauldron / Ceaunul de Aur
+models/items/plicMixt.glb,items,plicMixt,52,7,0.23 x 0.02 x 0.16,,Envelope: the Tax on Mixt / Plicul cu Taxa pe Mixt
+models/items/plicPrefect.glb,items,plicPrefect,52,7,0.23 x 0.02 x 0.16,,Sealed Envelope for the Prefect / Plicul pentru Prefect
+models/items/borcanPrefect.glb,items,borcanPrefect,156,21,0.15 x 0.20 x 0.15,,A Jar for the Prefect / Borcanul pentru Prefect
+models/items/ardeiSpecial.glb,items,ardeiSpecial,24,4,0.08 x 0.11 x 0.05,,«Special Pepper» (a Paper Bag) / Ardeiul Special
+models/items/ladaRosii.glb,items,ladaRosii,1020,127,0.50 x 0.24 x 0.34,,Crate of Tomatoes (Iuga) / Lada cu Roșii
+models/items/ladaVin.glb,items,ladaVin,348,43,0.42 x 0.31 x 0.30,,Crate of Tomato Wine (for the Parish) / Lada cu Vin (pentru Parohie)
+models/items/ladaBulion.glb,items,ladaBulion,1020,127,0.50 x 0.24 x 0.34,,Crate of Bulion (for the Inn) / Lada cu Bulion (pentru Han)
+models/items/ladaKetchup.glb,items,ladaKetchup,348,43,0.42 x 0.31 x 0.30,,Crate of Ketchup (for Gheri) / Lada cu Ketchup (pentru Gheri)
+models/items/megafon.glb,items,megafon,92,12,0.23 x 0.24 x 0.31,,Vânătoru's Megaphone / Megafonul lui Vânătoru
+models/items/urnaPLM.glb,items,urnaPLM,108,23,0.50 x 0.64 x 0.38,,The PLM's Ballot Box (Full) / Urna PLM (Plină)
+models/items/mostraVin.glb,items,mostraVin,170,22,0.08 x 0.32 x 0.08,,A Bottle of Communion Wine / O Sticlă de Vin de Împărtășanie
+models/items/lozRazuit.glb,items,lozRazuit,68,10,0.10 x 0.00 x 0.06,,Lottery Ticket «Lozul cel Mare» / Lozul cel Mare
+models/items/canistraBenzina.glb,items,canistraBenzina,100,14,0.18 x 0.53 x 0.34,,Canister of Petrol (10 L) / Canistra cu Benzină
+models/items/acumulator.glb,items,acumulator,116,16,0.25 x 0.22 x 0.18,,Car Battery (12 V) / Acumulatorul
+models/items/cafeaAutomat.glb,items,cafeaAutomat,84,11,0.07 x 0.09 x 0.07,,Coffee from the Machine / Cafeaua de la Automat
+models/items/registruRosiitas.glb,items,registruRosiitas,24,6,0.25 x 0.06 x 0.33,,The Register of Roșiitas / Registrul Roșiitas
+models/items/pliantRosiitas.glb,items,pliantRosiitas,12,3,0.19 x 0.00 x 0.23,,Leaflet: Roșiitas / Pliantul Roșiitas
+models/items/bonCasa2.glb,items,bonCasa2,12,3,0.08 x 0.00 x 0.24,,Receipt That Printed Itself / Bonul de la Casa 2
+models/items/bonProfetie.glb,items,bonProfetie,12,3,0.08 x 0.00 x 0.24,,The Receipt of Prophecy (Casa 1 + Casa 2) / Bonul Profeției
+models/items/ceasTurbo.glb,items,ceasTurbo,208,27,0.05 x 0.07 x 0.01,,Turbo's Watch (Borcanu de Jos) / Ceasul lui Turbo
+models/items/asfaltSaci.glb,items,asfaltSaci,24,5,0.25 x 0.26 x 0.17,,Four Sacks of Asphalt (2009) / Sacii cu Asfalt
+models/items/lacrimiCeapa.glb,items,lacrimiCeapa,126,17,0.08 x 0.30 x 0.08,,Three Tears of the Great Onion / Lacrimile Cepei
+models/items/cheiaNu.glb,items,cheiaNu,72,11,0.08 x 0.01 x 0.15,,The Key Marked NU / Cheia «NU»
+models/items/fisaInternare.glb,items,fisaInternare,12,3,0.19 x 0.00 x 0.23,,Admission Form of the Clinica Roz / Fișa de Internare
+models/items/ciorbaSandu.glb,items,ciorbaSandu,100,13,0.17 x 0.11 x 0.18,,Sandu's Ciorbă / Ciorba lui Sandu
+models/items/ceaunSandu.glb,items,ceaunSandu,300,36,0.38 x 0.40 x 0.34,,A Ceaun for Sandu's Ciorbă / Ceaunul lui Sandu
+models/items/borsMaria.glb,items,borsMaria,188,24,0.19 x 0.27 x 0.18,,Baba Maria's Borș / Borșul Mariei
+models/items/leustean.glb,items,leustean,24,4,0.07 x 0.11 x 0.03,,A Bunch of Leuștean / Leușteanul
+models/items/scanduri.glb,items,scanduri,24,5,0.25 x 0.26 x 0.17,,Planks of 1998 / Scândurile
+models/items/cheieCamin.glb,items,cheieCamin,72,11,0.08 x 0.01 x 0.15,,Key of the Căminul Cultural / Cheia Căminului
+models/items/cafeaMirela.glb,items,cafeaMirela,84,11,0.07 x 0.09 x 0.07,,Coffee for Doamna Mirela / Cafeaua Mirelei
+models/items/caietBorcane.glb,items,caietBorcane,24,6,0.25 x 0.06 x 0.33,,The Jar Ledger / Caietul cu Borcane
+models/items/biletGogu.glb,items,biletGogu,12,3,0.19 x 0.00 x 0.23,,A Note under a Lantern / Biletul lui Gogu
+models/items/caseta1998.glb,items,caseta1998,96,12,0.10 x 0.02 x 0.06,,"Cassette: Discotecă Sâmbătă, 1998 / Caseta din 1998"
+models/items/rolaFilm.glb,items,rolaFilm,60,8,0.26 x 0.04 x 0.46,,"Film Reel: «Jurnalul Zacuștii», 1979 / Rola de Film"
+models/items/procesVerbal1983.glb,items,procesVerbal1983,24,6,0.25 x 0.06 x 0.33,,"Minutes of the Valley's Delegation, 1983 / Procesul-Verbal al Delegației"
+models/items/proiector.glb,items,proiector,100,21,0.38 x 0.24 x 0.18,,Pentacon Projector (1971) / Proiectorul
+models/items/borcanFurat.glb,items,borcanFurat,120,16,0.15 x 0.20 x 0.15,,Stolen Jar (with a Label) / Borcanul Furat
+models/items/plangere.glb,items,plangere,52,7,0.25 x 0.00 x 0.32,,"Complaint, Form 3-C / Plângerea Penală"
+models/items/grau.glb,items,grau,24,5,0.25 x 0.26 x 0.17,,A Kilo of Wheat / Grâul
+models/items/coliva.glb,items,coliva,96,13,0.22 x 0.02 x 0.22,,Colivă for the Captain / Coliva
+models/items/rasaduri.glb,items,rasaduri,24,4,0.07 x 0.11 x 0.03,,Pepper Seedlings / Răsadurile
+models/items/limitator.glb,items,limitator,60,8,0.26 x 0.04 x 0.46,,Nelu's Throttle Governor / Limitatorul
+models/items/contract2004.glb,items,contract2004,48,7,0.25 x 0.04 x 0.32,,Contract nr. 12 / 2004 / Contractul de Renovare
+models/items/flexMarsia.glb,items,flexMarsia,24,4,0.06 x 0.02 x 0.25,,Mărsia's Angle Grinder / Flexul lui Mărsia
+models/items/vopsea.glb,items,vopsea,88,12,0.29 x 0.40 x 0.28,,Paint for Placards / Vopseaua
+models/items/becProiector.glb,items,becProiector,156,22,0.30 x 0.28 x 0.22,,Projector Bulb (1979) / Becul de Proiector
+models/items/plicPreot.glb,items,plicPreot,52,7,0.23 x 0.02 x 0.16,,An Envelope for the Părinte / Plicul Preotului
+models/items/predicaText.glb,items,predicaText,12,3,0.19 x 0.00 x 0.23,,"The Sermon, Typed / Predica"
+models/items/seminte1921.glb,items,seminte1921,24,4,0.07 x 0.11 x 0.03,,Tomato Seeds of 1921 / Semințele din 1921
+models/items/cheiaPoarta.glb,items,cheiaPoarta,72,11,0.08 x 0.01 x 0.15,,Key of the Gate in the Rock / Cheia Porții
+models/items/cheiaCopie.glb,items,cheiaCopie,44,7,0.03 x 0.01 x 0.07,,A Copy of the Key of the Gate / Copia Cheii
+models/items/retetaIahnie.glb,items,retetaIahnie,12,3,0.19 x 0.00 x 0.23,,The Fasolari's Iahnie (on a Napkin) / Rețeta de Iahnie
+models/items/sigiliuFasole.glb,items,sigiliuFasole,64,15,0.07 x 0.13 x 0.05,,The Seal of the Tower of the Bean / Sigiliul Fasolarilor
+models/items/hartaPadurii.glb,items,hartaPadurii,64,9,0.24 x 0.05 x 0.05,,Map of Pădurea Mare (1975) / Harta Pădurii
+models/items/decizieDirector.glb,items,decizieDirector,52,7,0.25 x 0.00 x 0.32,,Decision no. 1 / Decizia nr. 1
+models/items/carteaCepei.glb,items,carteaCepei,24,6,0.25 x 0.06 x 0.33,,The Book of the Onion / Cartea Cepei
+models/items/devizCamin.glb,items,devizCamin,36,13,0.23 x 0.02 x 0.32,,"Estimate: the Cămin, 87% / Devizul Căminului"
+models/items/autorizatie7.glb,items,autorizatie7,52,7,0.25 x 0.00 x 0.32,,Building Permit no. 7 of 1998 / Autorizația nr. 7
+models/items/promisiuneAsfalt.glb,items,promisiuneAsfalt,52,7,0.25 x 0.00 x 0.32,,A Promise of Asphalt / Promisiunea de Asfalt
+models/items/bolurihartie.glb,items,bolurihartie,12,4,0.19 x 0.06 x 0.17,,Two Hundred Paper Bowls / Bolurile de Hârtie
+models/items/stickerePLM.glb,items,stickerePLM,24,4,0.09 x 0.12 x 0.01,,Stickers: «Cu Sprijinul PLM» / Stickerele PLM
+models/items/megafonLiga.glb,items,megafonLiga,92,12,0.23 x 0.24 x 0.31,,The Liga's Megaphone / Megafonul Ligii
+models/items/agheasma.glb,items,agheasma,126,17,0.08 x 0.30 x 0.08,,Agheasmă / Agheasma
+models/items/sare1612.glb,items,sare1612,24,4,0.10 x 0.15 x 0.05,,The Salt of 1612 / Sarea din 1612
+models/items/taciune.glb,items,taciune,100,14,0.18 x 0.53 x 0.34,,An Ember of 1952 / Tăciunele
+models/items/bobulLuiBob.glb,items,bobulLuiBob,24,4,0.07 x 0.11 x 0.03,,Moș Bob's Bean / Bobul lui Bob
+models/items/ciupercaMiezului.glb,items,ciupercaMiezului,44,6,0.06 x 0.07 x 0.06,,The Midnight Mushroom / Ciuperca de la Miezul Nopții
+models/items/stratul11.glb,items,stratul11,92,12,0.09 x 0.12 x 0.09,,The Eleventh Layer / Stratul Unsprezece
+models/items/capacNou.glb,items,capacNou,60,8,0.26 x 0.04 x 0.46,,A Lid for the First Borcan / Capacul
+models/items/afisInchis.glb,items,afisInchis,12,3,0.19 x 0.00 x 0.23,,«Închis Duminică» / Afișul Șepcii
+models/items/scrisoriMarian.glb,items,scrisoriMarian,52,7,0.23 x 0.02 x 0.16,,Twenty-seven Letters from Torino / Scrisorile lui Marian
+models/items/scrisoriFurate.glb,items,scrisoriFurate,52,7,0.23 x 0.02 x 0.16,,Twenty-seven Letters (Taken) / Scrisorile Luate
+models/items/scrisoareVasile.glb,items,scrisoareVasile,52,7,0.23 x 0.02 x 0.16,,Vasile's Letter / Scrisoarea lui Vasile
+models/items/scrisoareCopie.glb,items,scrisoareCopie,12,3,0.19 x 0.00 x 0.23,,The Letter (a Copy) / Copia Scrisorii
+models/items/caramida5.glb,items,caramida5,12,3,0.20 x 0.20 x 0.20,,A Brick of the Fifth Pillar / Cărămida
+models/items/casetaB.glb,items,casetaB,96,12,0.10 x 0.02 x 0.06,,"Cassette: 1998, Part B / Caseta, Partea B"
+models/items/oalaSandu.glb,items,oalaSandu,144,18,0.34 x 0.21 x 0.29,,The Pot from Treviso / Oala din Treviso
+models/items/cheieDaciaCostel.glb,items,cheieDaciaCostel,44,7,0.03 x 0.01 x 0.07,,Key of Costel's Dacia / Cheia Daciei lui Costel
+models/items/cheieGalbena.glb,items,cheieGalbena,44,7,0.03 x 0.01 x 0.07,,Key of the Yellow Dacia / Cheia Daciei Galbene
+models/items/cheieRosie.glb,items,cheieRosie,44,7,0.03 x 0.01 x 0.07,,Key of the Red Dacia / Cheia Daciei Roșii
+models/items/cheieMarius.glb,items,cheieMarius,44,7,0.03 x 0.01 x 0.07,,Key of Marius's Car / Cheia lui Marius
+models/items/cheieVasile.glb,items,cheieVasile,44,7,0.03 x 0.01 x 0.07,,Key of Vasile's Dacia / Cheia lui Vasile
+models/items/cheiePrimar.glb,items,cheiePrimar,44,7,0.03 x 0.01 x 0.07,,Key of the Mayor's Car / Cheia Primarului
+models/items/cheieStan.glb,items,cheieStan,44,7,0.03 x 0.01 x 0.07,,Key of the Stans' Dacia / Cheia Familiei Stan
+models/items/cheieRelu.glb,items,cheieRelu,44,7,0.03 x 0.01 x 0.07,,Key of Relu's Black Car / Cheia lui Relu
+models/items/cheiePolitie.glb,items,cheiePolitie,44,7,0.03 x 0.01 x 0.07,,Key of the Police Car / Cheia Poliției
+models/items/bookGica.glb,items,bookGica,24,6,0.25 x 0.06 x 0.33,,Nea Gică's Notebook of Theories / Caietul cu Teorii
+models/items/bookTache.glb,items,bookTache,12,3,0.19 x 0.00 x 0.23,,The Fence: Nea Tache's Evidence / Dovezile lui Tache
+models/items/bookGeta.glb,items,bookGeta,12,3,0.19 x 0.00 x 0.23,,Tanti Geta's Little Notebook / Caietul Getei
+models/items/bookPantelimon.glb,items,bookPantelimon,12,3,0.19 x 0.00 x 0.23,,Shopping List (14 March 1987) / Lista de Cumpărături
+models/items/bookPlicuri.glb,items,bookPlicuri,24,6,0.25 x 0.06 x 0.33,,The Register of Envelopes / Registrul Plicurilor
+models/items/bookDatornici.glb,items,bookDatornici,24,6,0.25 x 0.06 x 0.33,,The Register of Debtors / Registrul Datornicilor
+models/items/bookViorica.glb,items,bookViorica,12,3,0.19 x 0.00 x 0.23,,Medical Record: Moș Pavel / Fișa lui Moș Pavel
+models/items/registruAsociatie.glb,items,registruAsociatie,24,6,0.25 x 0.06 x 0.33,,Register of the Asociația de Proprietari / Registrul Asociației
+models/items/registruIntrari.glb,items,registruIntrari,24,6,0.25 x 0.06 x 0.33,,"Register of Entries and Exits, 1997 / Registrul de Intrări-Ieșiri"
+models/items/cheiaTerasei.glb,items,cheiaTerasei,72,11,0.08 x 0.01 x 0.15,,Key of the Roof / Cheia Terasei
+models/items/cheiaSubsol.glb,items,cheiaSubsol,44,7,0.03 x 0.01 x 0.07,,Key of the Basement / Cheia Subsolului
+models/items/cheiaScarii.glb,items,cheiaScarii,44,7,0.03 x 0.01 x 0.07,,Key of the Stairwell / Cheia Scării
+models/items/hartieIndigo.glb,items,hartieIndigo,12,3,0.19 x 0.00 x 0.23,,Carbon Paper / Hârtie Indigo
+models/items/adresaPrimarie.glb,items,adresaPrimarie,12,3,0.19 x 0.00 x 0.23,,Official Letter No. 1/2026 of the Primărie / Adresa Primăriei
+models/items/releu1997.glb,items,releu1997,204,26,0.20 x 0.06 x 0.14,,The Relay of 1997 / Releul din 1997
+models/items/becNou.glb,items,becNou,156,22,0.30 x 0.28 x 0.22,,"A Light Bulb (40 W, in its Box) / Becul"
+models/items/becArs2011.glb,items,becArs2011,156,22,0.30 x 0.28 x 0.22,,The Bulb of the Second Floor (2011) / Becul Ars din 2011
+models/items/calculRezistenta.glb,items,calculRezistenta,12,3,0.19 x 0.00 x 0.23,,"Structural Calculation (Roof, Bloc A1) / Calculul de Rezistență"
+models/items/scrisoareSorin.glb,items,scrisoareSorin,12,3,0.19 x 0.00 x 0.23,,Letter from Stuttgart / Scrisoarea lui Sorin
+models/items/ordinul1988.glb,items,ordinul1988,64,9,0.24 x 0.05 x 0.05,,Order No. 14 of 1988 (a Copy) / Ordinul nr. 14/1988
+models/items/planurileCombinatului.glb,items,planurileCombinatului,64,9,0.24 x 0.05 x 0.05,,Plans of the Combinat (1979) / Planurile Combinatului
+models/items/vedereValencia.glb,items,vedereValencia,12,3,0.19 x 0.00 x 0.23,,A Postcard from Valencia / Vederea din Valencia
+models/items/inelConcurs.glb,items,inelConcurs,116,16,0.03 x 0.03 x 0.01,,Ring of «Fulgerul» (1986) / Inelul lui Fulgerul
+models/items/scrisoare1995.glb,items,scrisoare1995,12,3,0.19 x 0.00 x 0.23,,"A Letter of 1995, Never Delivered / Scrisoarea din 1995"
+models/items/scrisoareZiar.glb,items,scrisoareZiar,12,3,0.19 x 0.00 x 0.23,,Letter to the Newspapers (Draft No. 412) / Scrisoarea către Ziare
+models/items/casetaRevolutie.glb,items,casetaRevolutie,96,13,0.10 x 0.02 x 0.06,,"Cassette: «Revoluția, 22.XII.1989 (1/2)» / Caseta Revoluției"
+models/items/casetaMeci.glb,items,casetaMeci,96,12,0.10 x 0.02 x 0.06,,"Cassette: «România – Suedia, 10.VII.1994» / Caseta Meciului"
+models/items/medalieMilitara.glb,items,medalieMilitara,72,12,0.03 x 0.08 x 0.01,,"Medal «Meritul Militar», Third Class / Medalia"
+models/items/porumbBoabe.glb,items,porumbBoabe,24,4,0.07 x 0.11 x 0.03,,Corn for Pigeons / Porumb pentru Porumbei
+models/items/penaPorumbel.glb,items,penaPorumbel,12,3,0.09 x 0.00 x 0.17,,Pigeon Feather / Pana de Porumbel
+models/items/bereGermana.glb,items,bereGermana,92,13,0.07 x 0.26 x 0.07,,German Beer (from Sorin) / Bere Nemțească
+models/items/chorizo.glb,items,chorizo,80,11,0.19 x 0.03 x 0.15,,Chorizo (from Valencia) / Chorizo
+models/items/cafeaNes.glb,items,cafeaNes,84,11,0.07 x 0.09 x 0.07,,A Mug of Nes / Cana de Nes
+sounds/sfx/uiClick.ogg,sfx,uiClick,,5,0.12 s,,Menu click
+sounds/sfx/uiOpen.ogg,sfx,uiOpen,,5,0.23 s,,Menu opens
+sounds/sfx/uiClose.ogg,sfx,uiClose,,5,0.21 s,,Menu closes
+sounds/sfx/pickup.ogg,sfx,pickup,,5,0.14 s,,Pick up an item
+sounds/sfx/pickupJar.ogg,sfx,pickupJar,,6,0.40 s,,Pick up a jar (glass clink)
+sounds/sfx/eatJar.ogg,sfx,eatJar,,7,0.53 s,,Eat from a jar
+sounds/sfx/drop.ogg,sfx,drop,,5,0.16 s,,Drop an item
+sounds/sfx/eat.ogg,sfx,eat,,8,0.54 s,,Eat
+sounds/sfx/drink.ogg,sfx,drink,,7,0.65 s,,Drink
+sounds/sfx/coins.ogg,sfx,coins,,6,0.30 s,,Coins
+sounds/sfx/equip.ogg,sfx,equip,,5,0.15 s,,Equip
+sounds/sfx/door.ogg,sfx,door,,6,0.40 s,,Door opens
+sounds/sfx/doorClose.ogg,sfx,doorClose,,5,0.23 s,,Door closes
+sounds/sfx/creak.ogg,sfx,creak,,11,0.68 s,,Creak
+sounds/sfx/locked.ogg,sfx,locked,,5,0.23 s,,Locked
+sounds/sfx/unlock.ogg,sfx,unlock,,5,0.24 s,,Unlock
+sounds/sfx/containerOpen.ogg,sfx,containerOpen,,6,0.26 s,,Open a container
+sounds/sfx/scrape.ogg,sfx,scrape,,10,0.78 s,,Scrape
+sounds/sfx/stamp.ogg,sfx,stamp,,5,0.20 s,,Rubber stamp
+sounds/sfx/page.ogg,sfx,page,,6,0.26 s,,Turn a page
+sounds/sfx/jump.ogg,sfx,jump,,5,0.14 s,,Jump
+sounds/sfx/land.ogg,sfx,land,,5,0.16 s,,Land
+sounds/sfx/hurt.ogg,sfx,hurt,,6,0.26 s,,Get hurt
+sounds/sfx/block.ogg,sfx,block,,5,0.20 s,,Block
+sounds/sfx/swing.ogg,sfx,swing,,6,0.24 s,,Weapon swing
+sounds/sfx/hit.ogg,sfx,hit,,5,0.18 s,,Hit
+sounds/sfx/hitMetal.ogg,sfx,hitMetal,,5,0.33 s,,Hit metal
+sounds/sfx/skillup.ogg,sfx,skillup,,8,0.54 s,,Skill increased
+sounds/sfx/questStart.ogg,sfx,questStart,,17,1.72 s,,Quest started
+sounds/sfx/questDone.ogg,sfx,questDone,,22,2.28 s,,Quest completed
+sounds/sfx/discover.ogg,sfx,discover,,15,1.46 s,,Location discovered
+sounds/sfx/achievement.ogg,sfx,achievement,,9,0.82 s,,Achievement
+sounds/sfx/radio.ogg,sfx,radio,,15,1.28 s,,Radio static
+sounds/sfx/bless.ogg,sfx,bless,,13,2.08 s,,Blessing of the Borcan
+sounds/sfx/bag.ogg,sfx,bag,,10,0.68 s,,Ward of the Plastic Bag
+sounds/sfx/babaCall.ogg,sfx,babaCall,,22,1.78 s,,Call of the Baba
+sounds/sfx/flame.ogg,sfx,flame,,11,0.98 s,,Moldavian Flame
+sounds/sfx/thunder.ogg,sfx,thunder,,19,2.36 s,,Thunder
+sounds/sfx/bark.ogg,sfx,bark,,5,0.16 s,,Dog bark
+sounds/sfx/cluck.ogg,sfx,cluck,,5,0.13 s,,Chicken
+sounds/sfx/honk.ogg,sfx,honk,,7,0.33 s,,Goose honk (short)
+sounds/sfx/gooseHonk.ogg,sfx,gooseHonk,,9,0.54 s,,"Goose honk (a domestic goose, twice)"
+sounds/sfx/gooseHiss.ogg,sfx,gooseHiss,,11,0.89 s,,Goose hiss
+sounds/sfx/howl.ogg,sfx,howl,,12,2.28 s,,Wolf howl
+sounds/sfx/generator.ogg,sfx,generator,,10,0.71 s,,Generator starts
+sounds/sfx/bell.ogg,sfx,bell,,21,3.58 s,,Church bell
+sounds/sfx/cheer.ogg,sfx,cheer,,13,1.23 s,,Crowd cheers
+sounds/sfx/stir.ogg,sfx,stir,,7,0.43 s,,Stirring the cauldron
+sounds/sfx/burn.ogg,sfx,burn,,9,0.68 s,,Something burns
+sounds/sfx/busEngine.ogg,sfx,busEngine,,14,1.57 s,,Bus engine
+sounds/sfx/busDoor.ogg,sfx,busDoor,,7,0.48 s,,Bus door
+sounds/sfx/busBrake.ogg,sfx,busBrake,,15,1.48 s,,Bus air brakes
+sounds/sfx/trikeBell.ogg,sfx,trikeBell,,6,0.65 s,,Nuya's tricycle bell
+sounds/sfx/anvil.ogg,sfx,anvil,,7,0.58 s,,Hammer on the anvil (the Ceaunari's forge)
+sounds/sfx/batClack.ogg,sfx,batClack,,5,0.14 s,,Two bats meet (the Zacuscari)
+sounds/sfx/slap.ogg,sfx,slap,,5,0.13 s,,"A slipper, applied with conviction"
+sounds/sfx/weld.ogg,sfx,weld,,6,0.24 s,,The welding arc
+sounds/sfx/mixer.ogg,sfx,mixer,,8,0.50 s,,The concrete mixer turning
+sounds/sfx/sizzle.ogg,sfx,sizzle,,9,0.63 s,,Fat on the hot plate of Gheri's spit
+sounds/sfx/growl.ogg,sfx,growl,,17,1.01 s,,A rabid dog growls
+sounds/sfx/rabidBark.ogg,sfx,rabidBark,,6,0.31 s,,A rabid dog barks
+sounds/sfx/groan.ogg,sfx,groan,,27,1.73 s,,A risen voter of the PLM groans
+sounds/sfx/bottle.ogg,sfx,bottle,,5,0.26 s,,"A bottle, on somebody's head"
+sounds/sfx/dig.ogg,sfx,dig,,9,0.58 s,,Earth thrown up (the voters rise)
+sounds/sfx/screech.ogg,sfx,screech,,12,0.98 s,,Tyres screech (Turbo)
+sounds/sfx/thud.ogg,sfx,thud,,6,0.33 s,,Hit by a car (Turbo); a stone landing
+sounds/sfx/caw.ogg,sfx,caw,,8,0.50 s,,Aurica caws
+sounds/sfx/flap.ogg,sfx,flap,,7,0.36 s,,Aurica's wings
+sounds/sfx/rockfall.ogg,sfx,rockfall,,37,3.68 s,,"The tunnel comes down again: a long roar, stones, gravel running"
+sounds/footsteps/footstep_grass_1.wav,footsteps,footstep_grass_1,,13,0.15 s,,Footstep on grass
+sounds/footsteps/footstep_grass_2.wav,footsteps,footstep_grass_2,,14,0.16 s,,Footstep on grass
+sounds/footsteps/footstep_grass_3.wav,footsteps,footstep_grass_3,,13,0.15 s,,Footstep on grass
+sounds/footsteps/footstep_grass_4.wav,footsteps,footstep_grass_4,,14,0.17 s,,Footstep on grass
+sounds/footsteps/footstep_dirt_1.wav,footsteps,footstep_dirt_1,,12,0.14 s,,Footstep on dirt
+sounds/footsteps/footstep_dirt_2.wav,footsteps,footstep_dirt_2,,14,0.16 s,,Footstep on dirt
+sounds/footsteps/footstep_dirt_3.wav,footsteps,footstep_dirt_3,,12,0.14 s,,Footstep on dirt
+sounds/footsteps/footstep_dirt_4.wav,footsteps,footstep_dirt_4,,13,0.15 s,,Footstep on dirt
+sounds/footsteps/footstep_mud_1.wav,footsteps,footstep_mud_1,,13,0.15 s,,Footstep on mud
+sounds/footsteps/footstep_mud_2.wav,footsteps,footstep_mud_2,,15,0.17 s,,Footstep on mud
+sounds/footsteps/footstep_mud_3.wav,footsteps,footstep_mud_3,,14,0.17 s,,Footstep on mud
+sounds/footsteps/footstep_mud_4.wav,footsteps,footstep_mud_4,,14,0.16 s,,Footstep on mud
+sounds/footsteps/footstep_asphalt_1.wav,footsteps,footstep_asphalt_1,,13,0.15 s,,Footstep on asphalt
+sounds/footsteps/footstep_asphalt_2.wav,footsteps,footstep_asphalt_2,,13,0.15 s,,Footstep on asphalt
+sounds/footsteps/footstep_asphalt_3.wav,footsteps,footstep_asphalt_3,,13,0.15 s,,Footstep on asphalt
+sounds/footsteps/footstep_asphalt_4.wav,footsteps,footstep_asphalt_4,,14,0.16 s,,Footstep on asphalt
+sounds/footsteps/footstep_stone_1.wav,footsteps,footstep_stone_1,,14,0.16 s,,Footstep on stone
+sounds/footsteps/footstep_stone_2.wav,footsteps,footstep_stone_2,,13,0.15 s,,Footstep on stone
+sounds/footsteps/footstep_stone_3.wav,footsteps,footstep_stone_3,,15,0.17 s,,Footstep on stone
+sounds/footsteps/footstep_stone_4.wav,footsteps,footstep_stone_4,,14,0.16 s,,Footstep on stone
+sounds/footsteps/footstep_wood_1.wav,footsteps,footstep_wood_1,,13,0.14 s,,Footstep on wood
+sounds/footsteps/footstep_wood_2.wav,footsteps,footstep_wood_2,,13,0.14 s,,Footstep on wood
+sounds/footsteps/footstep_wood_3.wav,footsteps,footstep_wood_3,,14,0.17 s,,Footstep on wood
+sounds/footsteps/footstep_wood_4.wav,footsteps,footstep_wood_4,,13,0.14 s,,Footstep on wood
+sounds/footsteps/footstep_forest_1.wav,footsteps,footstep_forest_1,,15,0.17 s,,Footstep on forest
+sounds/footsteps/footstep_forest_2.wav,footsteps,footstep_forest_2,,14,0.16 s,,Footstep on forest
+sounds/footsteps/footstep_forest_3.wav,footsteps,footstep_forest_3,,13,0.15 s,,Footstep on forest
+sounds/footsteps/footstep_forest_4.wav,footsteps,footstep_forest_4,,14,0.16 s,,Footstep on forest
+sounds/footsteps/footstep_carpet_1.wav,footsteps,footstep_carpet_1,,15,0.17 s,,Footstep on carpet
+sounds/footsteps/footstep_carpet_2.wav,footsteps,footstep_carpet_2,,14,0.17 s,,Footstep on carpet
+sounds/footsteps/footstep_carpet_3.wav,footsteps,footstep_carpet_3,,12,0.14 s,,Footstep on carpet
+sounds/footsteps/footstep_carpet_4.wav,footsteps,footstep_carpet_4,,13,0.15 s,,Footstep on carpet
+sounds/voices/mumble_man_short.wav,voices,mumble_man_short,,32,0.37 s,,"Mumbled ""speech"", man voice"
+sounds/voices/mumble_man_medium.wav,voices,mumble_man_medium,,66,0.77 s,,"Mumbled ""speech"", man voice"
+sounds/voices/mumble_man_long.wav,voices,mumble_man_long,,123,1.43 s,,"Mumbled ""speech"", man voice"
+sounds/voices/mumble_man_low_short.wav,voices,mumble_man_low_short,,34,0.39 s,,"Mumbled ""speech"", man_low voice"
+sounds/voices/mumble_man_low_medium.wav,voices,mumble_man_low_medium,,59,0.69 s,,"Mumbled ""speech"", man_low voice"
+sounds/voices/mumble_man_low_long.wav,voices,mumble_man_low_long,,120,1.40 s,,"Mumbled ""speech"", man_low voice"
+sounds/voices/mumble_woman_short.wav,voices,mumble_woman_short,,26,0.30 s,,"Mumbled ""speech"", woman voice"
+sounds/voices/mumble_woman_medium.wav,voices,mumble_woman_medium,,55,0.64 s,,"Mumbled ""speech"", woman voice"
+sounds/voices/mumble_woman_long.wav,voices,mumble_woman_long,,120,1.40 s,,"Mumbled ""speech"", woman voice"
+sounds/voices/mumble_baba_short.wav,voices,mumble_baba_short,,36,0.41 s,,"Mumbled ""speech"", baba voice"
+sounds/voices/mumble_baba_medium.wav,voices,mumble_baba_medium,,55,0.64 s,,"Mumbled ""speech"", baba voice"
+sounds/voices/mumble_baba_long.wav,voices,mumble_baba_long,,143,1.65 s,,"Mumbled ""speech"", baba voice"
+sounds/voices/mumble_monk_short.wav,voices,mumble_monk_short,,35,0.41 s,,"Mumbled ""speech"", monk voice"
+sounds/voices/mumble_monk_medium.wav,voices,mumble_monk_medium,,50,0.58 s,,"Mumbled ""speech"", monk voice"
+sounds/voices/mumble_monk_long.wav,voices,mumble_monk_long,,110,1.27 s,,"Mumbled ""speech"", monk voice"
+sounds/ambience/exterior_day.ogg,ambience,exterior_day,,184,24.00 s,loop,Wind and birds (seamless loop)
+sounds/ambience/exterior_night.ogg,ambience,exterior_night,,198,24.00 s,loop,Wind and crickets (seamless loop)
+sounds/ambience/exterior_rain.ogg,ambience,exterior_rain,,232,24.00 s,loop,Rain and wind (seamless loop)
+sounds/ambience/cave.ogg,ambience,cave,,162,24.00 s,loop,Cave drone (seamless loop)
+sounds/ambience/tavern.ogg,ambience,tavern,,181,24.00 s,loop,Inn room tone (seamless loop)
+sounds/ambience/factory.ogg,ambience,factory,,203,24.00 s,loop,Factory hum (seamless loop)
+sounds/ambience/interior_room.ogg,ambience,interior_room,,178,24.00 s,loop,Quiet room tone (seamless loop)
+sounds/music/music_title.ogg,music,music_title,,177,40.00 s,loop,Title screen: slow doina over a drone (seamless loop)
+sounds/music/music_explore.ogg,music,music_explore,,98,40.00 s,loop,Exploring the valley by day (seamless loop)
+sounds/music/music_night.ogg,music,music_night,,169,40.00 s,loop,The valley at night (seamless loop)
+sounds/music/music_tavern.ogg,music,music_tavern,,383,40.00 s,loop,Inn: fast accordion with bass (seamless loop)
+sounds/music/music_church.ogg,music,music_church,,266,40.00 s,loop,Church: low choir (seamless loop)
+sounds/music/music_tower.ogg,music,music_tower,,276,40.00 s,loop,Dr. Ceapă's tower (seamless loop)
+sounds/music/music_cave.ogg,music,music_cave,,132,40.00 s,loop,Caves (seamless loop)
+sounds/music/music_combat.ogg,music,music_combat,,433,40.00 s,loop,Combat (seamless loop)
+sounds/music/music_boiling.ogg,music,music_boiling,,422,40.00 s,loop,The Great Boiling (seamless loop)
+sounds/voices/bankcor_greeting.ogg,voices,bankcor_greeting,,101,10.52 s,,"Bank-Cor greets a client: three voices, barbershop style (in the game every line of theirs is arranged like this on the fly)"
+sounds/voices/bankcor_seven_is_the_law.ogg,voices,bankcor_seven_is_the_law,,100,10.02 s,,Bank-Cor sings the terms of the loan (in the game every line of theirs is arranged like this on the fly)
+sounds/voices/bankcor_ballad_of_the_seven_days.ogg,voices,bankcor_ballad_of_the_seven_days,,108,10.92 s,,The Ballad of the Seven Days (in the game every line of theirs is arranged like this on the fly)
+sounds/music/manele_turbo.ogg,music,manele_turbo,,182,18.46 s,loop,"The manea in Iancuț «Turbo»'s Dacia: darbuka, bass and a lead in A «arăbească», 104 BPM — four bars, twice (seamless loop)"
+sounds/music/nuya_nicaieri_in_rigmani.ogg,music,nuya_nicaieri_in_rigmani,,895,97.49 s,,"Nuya — «Nicăieri în Rigmani», 1:38, 128 BPM, A minor: the whole song"

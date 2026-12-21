@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=World of Zacusca
+GenericName=Role-Playing Game
+GenericName[ro]=Joc de rol
+Comment=A humorous Romanian low-poly open-world RPG about zacuscă
+Comment[ro]=Un RPG cu lume deschisă despre zacuscă, borcane și bunici
+Exec=world-of-zacusca
+Icon=world-of-zacusca
+Terminal=false
+Categories=Game;RolePlaying;AdventureGame;
+Keywords=rpg;romania;zacusca;village;open world;
+StartupNotify=true
+StartupWMClass=WorldOfZacusca

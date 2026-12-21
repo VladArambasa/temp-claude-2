@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>ro.borcan.worldofzacusca</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>World of Zacusca</name>
+  <summary>A humorous Romanian low-poly open-world RPG about zacuscă</summary>
+  <description>
+    <p>Arrive by bus in the village of Borcanu de Jos, where you are late. For the peppers.
+    Explore the village, the great forest, the monastery of the Sacred Borcan, the Onion Cave
+    and the abandoned vegetable-preservation factory. Talk to grandmothers, settle a fence dispute,
+    restore the generator, find the Original Recipe and stir the Great Boiling.</p>
+  </description>
+  <launchable type="desktop-id">world-of-zacusca.desktop</launchable>
+  <categories><category>Game</category><category>RolePlaying</category></categories>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-cartoon">mild</content_attribute>
+    <content_attribute id="drugs-alcohol">mild</content_attribute>
+  </content_rating>
+  <releases><release version="@VERSION@" date="@DATE@"/></releases>
+</component>
